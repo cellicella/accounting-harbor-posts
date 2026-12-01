@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--navy:#0E2A4D;--navy2:#163A66;--gold:#C49A4A;--gold2:#E2C27F;--cream:#FBF7F0;--mint:#D8F0E4;--mintD:#5DAE8B;--lav:#E6E0F5;--lavD:#8C7BC4;--pink:#F8DDE3;--pinkD:#D9849A;}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:var(--cream);font-family:Inter,sans-serif;position:relative;color:var(--navy)}
+/* header */
+.hdr{position:absolute;inset:0 0 auto 0;height:210px}
+.hdr .logo{position:absolute;left:64px;top:52px;height:104px}
+.swoosh{position:absolute;left:0;top:0}
+/* headline */
+.eyebrow{position:absolute;left:64px;top:232px;font:600 22px Montserrat;letter-spacing:4px;color:var(--gold);text-transform:uppercase;display:flex;align-items:center;gap:14px}
+.eyebrow:before{content:"";width:46px;height:3px;background:var(--gold);border-radius:2px}
+h1{position:absolute;left:64px;right:64px;top:276px;font:800 74px/1.08 Montserrat;letter-spacing:-1.5px;color:var(--navy)}
+h1 em{font-style:normal;color:var(--gold)}
+.sub{position:absolute;left:64px;right:120px;top:462px;font:400 29px/1.45 Inter;color:#3A4D66}
+.sub b{font-weight:600;color:var(--navy)}
+/* stage */
+.stage{position:absolute;left:0;right:0;top:575px;height:520px;perspective:1600px}
+.desk{position:absolute;left:90px;right:90px;bottom:18px;height:70px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(14,42,77,.22),rgba(14,42,77,0) 70%)}
+.card{position:absolute;width:290px;height:400px;border-radius:22px;background:#fff;overflow:hidden;
+  box-shadow:0 30px 50px -18px rgba(14,42,77,.35),0 8px 18px rgba(14,42,77,.10);border:1px solid rgba(196,154,74,.55)}
+.card .bar{height:92px;background:linear-gradient(135deg,var(--navy),var(--navy2));padding:18px 22px;position:relative}
+.card .bar:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold))}
+.card .n{position:absolute;right:18px;top:20px;width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);font:800 22px Montserrat;display:flex;align-items:center;justify-content:center}
+.card .t{font:600 25px/1.15 Lora;color:#fff}
+.card .q{font:600 15px Montserrat;color:var(--gold2);letter-spacing:.5px;margin-top:6px;text-transform:uppercase}
+.card .body{height:308px;padding:22px}
+.c1{left:92px;top:70px;transform:rotateY(14deg) rotateZ(-4deg)}
+.c3{right:92px;top:70px;transform:rotateY(-14deg) rotateZ(4deg)}
+.c2{left:395px;top:20px;width:300px;height:430px;z-index:3;transform:translateZ(40px)}
+.c2 .body{height:338px}
+.c1 .body{background:var(--mint)} .c2 .body{background:var(--lav)} .c3 .body{background:var(--pink)}
+.lines span{display:block;height:10px;border-radius:5px;background:rgba(14,42,77,.14);margin-bottom:10px}
+.badge{position:absolute;width:62px;height:62px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));display:flex;align-items:center;justify-content:center;box-shadow:0 10px 20px rgba(196,154,74,.45);border:3px solid #fff}
+.num{position:absolute;top:-6px;width:58px;height:58px;border-radius:50%;background:var(--gold);color:#fff;font:800 28px Montserrat;display:flex;align-items:center;justify-content:center;border:4px solid var(--cream);z-index:5;box-shadow:0 6px 14px rgba(14,42,77,.25)}
+.spark{position:absolute}
+/* cta */
+.cta{position:absolute;left:64px;right:64px;top:1106px;height:84px;border-radius:42px;background:#fff;border:2px solid var(--gold);display:flex;align-items:center;justify-content:space-between;padding:0 12px 0 36px;box-shadow:0 10px 24px -10px rgba(14,42,77,.25)}
+.cta .l{font:600 25px Montserrat;color:var(--navy)}
+.cta .l small{display:block;font:400 18px Inter;color:#5B6B80;margin-top:3px}
+.cta .btn{height:60px;padding:0 30px;border-radius:30px;background:var(--navy);color:#fff;font:700 21px Montserrat;display:flex;align-items:center;gap:10px}
+.cta .btn i{color:var(--gold2);font-style:normal}
+/* footer */
+.ftr{position:absolute;left:0;right:0;bottom:0;height:130px;background:var(--navy)}
+.ftr:before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold))}
+.svc{position:absolute;top:26px;left:0;right:0;display:flex;justify-content:center;gap:34px;font:600 19px Montserrat;color:#fff;letter-spacing:.3px}
+.svc span{display:flex;align-items:center;gap:9px}
+.contact{position:absolute;top:76px;left:0;right:0;display:flex;justify-content:center;gap:46px;font:500 22px Inter;color:var(--gold2)}
+.contact span{display:flex;align-items:center;gap:10px}
+</style></head>
+<body>
+<!-- header swoosh -->
+<svg class="swoosh" width="1080" height="210" viewBox="0 0 1080 210">
+  <path d="M640 0 H1080 V150 C960 190 820 120 700 60 C670 45 652 22 640 0Z" fill="#0E2A4D"/>
+  <path d="M600 0 C618 40 660 70 720 98 C840 154 960 196 1080 168" fill="none" stroke="#C49A4A" stroke-width="4"/>
+  <path d="M1000 40 l6 18 18 6 -18 6 -6 18 -6 -18 -18 -6 18 -6z" fill="#E2C27F"/>
+</svg>
+<div class="hdr"><img class="logo" src="assets/logo.png"></div>
+
+<div class="eyebrow">Financial Clarity</div>
+<h1>Before You Decide,<br>Check These <em>3 Reports</em></h1>
+<div class="sub">Each one answers a different question. <b>Together, they show where your business really stands.</b></div>
+
+<div class="stage">
+  <div class="desk"></div>
+
+  <!-- Card 1: P&L -->
+  <div class="card c1">
+    <div class="bar"><div class="n">1</div><div class="t">Profit &amp; Loss</div><div class="q">Are you profitable?</div></div>
+    <div class="body">
+      <svg width="246" height="170" viewBox="0 0 246 170">
+        <line x1="0" y1="168" x2="246" y2="168" stroke="#0E2A4D" stroke-opacity=".25" stroke-width="2"/>
+        <rect x="10" y="110" width="34" height="58" rx="6" fill="#5DAE8B" opacity=".55"/>
+        <rect x="58" y="88" width="34" height="80" rx="6" fill="#5DAE8B" opacity=".7"/>
+        <rect x="106" y="96" width="34" height="72" rx="6" fill="#5DAE8B" opacity=".6"/>
+        <rect x="154" y="58" width="34" height="110" rx="6" fill="#5DAE8B" opacity=".85"/>
+        <rect x="202" y="26" width="34" height="142" rx="6" fill="#0E2A4D"/>
+        <path d="M20 100 L75 76 L123 84 L171 46 L219 14" fill="none" stroke="#C49A4A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="219" cy="14" r="7" fill="#C49A4A"/>
+      </svg>
+      <div class="lines" style="margin-top:22px"><span style="width:90%"></span><span style="width:65%"></span><span style="width:78%"></span></div>
+    </div>
+  </div>
+
+  <!-- Card 2: Balance Sheet -->
+  <div class="card c2">
+    <div class="bar"><div class="n">2</div><div class="t">Balance Sheet</div><div class="q">What you own &amp; owe</div></div>
+    <div class="body">
+      <svg width="256" height="210" viewBox="0 0 256 210">
+        <rect x="0" y="0" width="122" height="34" rx="8" fill="#0E2A4D"/>
+        <rect x="134" y="0" width="122" height="34" rx="8" fill="#8C7BC4"/>
+        <g fill="#fff" opacity=".9">
+          <rect x="0" y="46" width="122" height="22" rx="6"/><rect x="134" y="46" width="122" height="22" rx="6"/>
+          <rect x="0" y="78" width="122" height="22" rx="6"/><rect x="134" y="78" width="122" height="22" rx="6"/>
+          <rect x="0" y="110" width="122" height="22" rx="6"/><rect x="134" y="110" width="122" height="22" rx="6"/>
+          <rect x="0" y="142" width="122" height="22" rx="6"/><rect x="134" y="142" width="122" height="22" rx="6"/>
+        </g>
+        <g fill="#8C7BC4" opacity=".35">
+          <rect x="10" y="53" width="70" height="8" rx="4"/><rect x="144" y="53" width="60" height="8" rx="4"/>
+          <rect x="10" y="85" width="56" height="8" rx="4"/><rect x="144" y="85" width="76" height="8" rx="4"/>
+          <rect x="10" y="117" width="80" height="8" rx="4"/><rect x="144" y="117" width="50" height="8" rx="4"/>
+          <rect x="10" y="149" width="62" height="8" rx="4"/><rect x="144" y="149" width="68" height="8" rx="4"/>
+        </g>
+        <rect x="0" y="178" width="256" height="30" rx="8" fill="none" stroke="#C49A4A" stroke-width="3"/>
+        <rect x="14" y="189" width="90" height="8" rx="4" fill="#C49A4A"/>
+      </svg>
+      <!-- scale icon -->
+      <div style="display:flex;justify-content:center;margin-top:16px">
+        <svg width="120" height="80" viewBox="0 0 120 80">
+          <line x1="60" y1="10" x2="60" y2="70" stroke="#0E2A4D" stroke-width="4" stroke-linecap="round"/>
+          <line x1="20" y1="20" x2="100" y2="20" stroke="#0E2A4D" stroke-width="4" stroke-linecap="round"/>
+          <path d="M8 46 L20 20 L32 46Z M88 46 L100 20 L112 46Z" fill="none" stroke="#C49A4A" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M6 46 a14 9 0 0 0 28 0z M86 46 a14 9 0 0 0 28 0z" fill="#C49A4A"/>
+          <rect x="42" y="68" width="36" height="6" rx="3" fill="#0E2A4D"/>
+          <circle cx="60" cy="12" r="5" fill="#C49A4A"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 3: Cash Flow -->
+  <div class="card c3">
+    <div class="bar"><div class="n">3</div><div class="t">Cash Flow</div><div class="q">Where cash goes</div></div>
+    <div class="body">
+      <svg width="246" height="170" viewBox="0 0 246 170">
+        <defs><linearGradient id="cf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9849A" stop-opacity=".55"/><stop offset="1" stop-color="#D9849A" stop-opacity="0"/></linearGradient></defs>
+        <line x1="0" y1="168" x2="246" y2="168" stroke="#0E2A4D" stroke-opacity=".25" stroke-width="2"/>
+        <path d="M0 120 C30 120 40 70 75 78 C110 86 115 130 150 108 C185 86 195 40 246 30 V168 H0Z" fill="url(#cf)"/>
+        <path d="M0 120 C30 120 40 70 75 78 C110 86 115 130 150 108 C185 86 195 40 246 30" fill="none" stroke="#0E2A4D" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="246" cy="30" r="0"/>
+      </svg>
+      <div style="display:flex;gap:12px;margin-top:20px">
+        <div style="flex:1;background:#fff;border-radius:12px;padding:12px;display:flex;align-items:center;gap:8px">
+          <svg width="26" height="26" viewBox="0 0 26 26"><circle cx="13" cy="13" r="13" fill="#5DAE8B"/><path d="M13 19 V7 M8 12 L13 7 L18 12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span style="font:700 15px Montserrat;color:#0E2A4D">IN</span>
+        </div>
+        <div style="flex:1;background:#fff;border-radius:12px;padding:12px;display:flex;align-items:center;gap:8px">
+          <svg width="26" height="26" viewBox="0 0 26 26"><circle cx="13" cy="13" r="13" fill="#D9849A"/><path d="M13 7 V19 M8 14 L13 19 L18 14" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span style="font:700 15px Montserrat;color:#0E2A4D">OUT</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <svg class="spark" style="left:40px;top:330px" width="30" height="30" viewBox="0 0 30 30"><path d="M15 0 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4z" fill="#C49A4A" opacity=".8"/></svg>
+  <svg class="spark" style="right:44px;top:360px" width="22" height="22" viewBox="0 0 30 30"><path d="M15 0 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4z" fill="#C49A4A" opacity=".7"/></svg>
+</div>
+
+<div class="cta">
+  <div class="l">Want clear monthly financial reports?<small>Accurate books for U.S. small businesses</small></div>
+  <div class="btn">Let's Talk <i>→</i></div>
+</div>
+
+<div class="ftr">
+  <div class="svc">
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h6"/></svg>Bookkeeping Services</span>
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>QuickBooks Support</span>
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Financial Reporting</span>
+  </div>
+  <div class="contact">
+    <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>www.accountingharbor.com</span>
+    <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 013 5a2 2 0 012-2z"/></svg>+1 646-814-3467</span>
+  </div>
+</div>
+</body></html>
