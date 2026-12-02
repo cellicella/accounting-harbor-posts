@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--navy:#0E2A4D;--navy2:#163A66;--gold:#C49A4A;--gold2:#E2C27F;--cream:#FBF7F0;--mint:#D8F0E4;--mintD:#4E9F7C;--lav:#E6E0F5;--lavD:#8C7BC4;--pink:#F8DDE3;--pinkD:#D9849A;}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:var(--cream);font-family:Inter,sans-serif;position:relative;color:var(--navy)}
+.logo{position:absolute;left:64px;top:52px;height:104px}
+.swoosh{position:absolute;left:0;top:0}
+.eyebrow{position:absolute;left:64px;top:222px;font:600 22px Montserrat;letter-spacing:4px;color:var(--gold);text-transform:uppercase;display:flex;align-items:center;gap:14px}
+.eyebrow:before{content:"";width:46px;height:3px;background:var(--gold);border-radius:2px}
+h1{position:absolute;left:64px;right:64px;top:264px;font:800 76px/1.06 Montserrat;letter-spacing:-1.5px}
+h1 em{font-style:normal;color:var(--gold);position:relative}
+h1 em:after{content:"";position:absolute;left:0;right:0;bottom:6px;height:8px;background:var(--gold);opacity:.25;border-radius:4px}
+.sub{position:absolute;left:64px;top:446px;font:500 30px Inter;color:#3A4D66}
+.sub b{color:var(--navy);font-weight:700}
+
+/* left visual: bank balance card */
+.bank{position:absolute;left:64px;top:528px;width:380px;height:540px;border-radius:28px;background:linear-gradient(160deg,#fff,#F4EFE6);
+  border:1px solid rgba(196,154,74,.5);box-shadow:0 34px 60px -24px rgba(14,42,77,.40),0 8px 18px rgba(14,42,77,.08);padding:30px 30px;transform:perspective(1400px) rotateY(8deg);}
+.bank .top{display:flex;align-items:center;gap:12px}
+.bank .ico{width:48px;height:48px;border-radius:14px;background:var(--navy);display:flex;align-items:center;justify-content:center}
+.bank .lbl{font:700 15px Montserrat;letter-spacing:2px;color:#6B7A8F;text-transform:uppercase}
+.bank .ttl{font:600 26px Lora;color:var(--navy);margin-top:2px}
+.bank .bigbar{margin-top:26px;height:300px;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;border:2px solid var(--navy)}
+.seg{display:flex;align-items:center;padding:0 18px;font:700 16px Montserrat;color:var(--navy);gap:10px}
+.seg i{width:12px;height:12px;border-radius:3px;display:block}
+.s1{flex:1.1;background:var(--pink)} .s2{flex:1.2;background:var(--lav)} .s3{flex:.9;background:#FBE9C9} .s4{flex:1.4;background:var(--mint);font-size:18px}
+.bank .brace{margin-top:20px;display:flex;align-items:center;gap:12px;font:600 17px Inter;color:#3A4D66}
+.bank .brace b{color:var(--mintD)}
+.chip{position:absolute;right:-26px;top:-22px;background:var(--gold);color:#fff;font:800 17px Montserrat;padding:10px 18px;border-radius:24px;box-shadow:0 10px 20px rgba(196,154,74,.45);border:3px solid var(--cream);letter-spacing:.5px}
+
+/* right list */
+.list{position:absolute;left:478px;right:64px;top:528px;display:flex;flex-direction:column;gap:16px}
+.row{background:#fff;border-radius:20px;padding:20px 22px;display:flex;gap:18px;align-items:center;border:1px solid rgba(14,42,77,.08);box-shadow:0 12px 26px -14px rgba(14,42,77,.28);height:122px}
+.row .n{flex:none;width:54px;height:54px;border-radius:16px;display:flex;align-items:center;justify-content:center;font:800 24px Montserrat;color:var(--navy)}
+.row h3{font:700 22px/1.2 Montserrat;color:var(--navy)}
+.row p{font:400 17.5px/1.35 Inter;color:#4A5B72;margin-top:5px}
+.r1 .n{background:var(--pink)} .r2 .n{background:var(--lav)} .r3 .n{background:#FBE9C9} .r4 .n{background:var(--mint)}
+
+.cta{position:absolute;left:64px;right:64px;top:1104px;height:84px;border-radius:42px;background:var(--navy);display:flex;align-items:center;justify-content:space-between;padding:0 12px 0 36px;box-shadow:0 14px 28px -12px rgba(14,42,77,.45)}
+.cta .l{font:600 24px Montserrat;color:#fff}
+.cta .l small{display:block;font:400 17px Inter;color:var(--gold2);margin-top:3px}
+.cta .btn{height:60px;padding:0 30px;border-radius:30px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);font:800 21px Montserrat;display:flex;align-items:center;gap:10px}
+
+.ftr{position:absolute;left:0;right:0;bottom:0;height:130px;background:var(--navy)}
+.ftr:before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold))}
+.svc{position:absolute;top:26px;left:0;right:0;display:flex;justify-content:center;gap:34px;font:600 19px Montserrat;color:#fff}
+.svc span,.contact span{display:flex;align-items:center;gap:9px}
+.contact{position:absolute;top:76px;left:0;right:0;display:flex;justify-content:center;gap:46px;font:500 22px Inter;color:var(--gold2)}
+</style></head>
+<body>
+<svg class="swoosh" width="1080" height="210" viewBox="0 0 1080 210">
+  <path d="M700 0 H1080 V120 C980 160 860 110 760 50 C730 32 712 16 700 0Z" fill="#0E2A4D"/>
+  <path d="M660 0 C690 46 740 76 800 98 C900 136 990 150 1080 136" fill="none" stroke="#C49A4A" stroke-width="4"/>
+  <path d="M1010 34 l6 18 18 6 -18 6 -6 18 -6 -18 -18 -6 18 -6z" fill="#E2C27F"/>
+</svg>
+<img class="logo" src="assets/logo.png">
+
+<div class="eyebrow">Cash vs. Profit</div>
+<h1>Your Bank Balance<br><em>Isn't</em> Your Profit</h1>
+<div class="sub"><b>4 reasons</b> the two numbers rarely match.</div>
+
+<div class="bank">
+  <div class="chip">Not all yours</div>
+  <div class="top">
+    <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2"><path d="M3 10l9-6 9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/></svg></div>
+    <div><div class="lbl">Business Account</div><div class="ttl">Bank Balance</div></div>
+  </div>
+  <div class="bigbar">
+    <div class="seg s1"><i style="background:#D9849A"></i>Sales tax owed</div>
+    <div class="seg s2"><i style="background:#8C7BC4"></i>Unpaid bills</div>
+    <div class="seg s3"><i style="background:#C49A4A"></i>Loan &amp; draws</div>
+    <div class="seg s4"><i style="background:#4E9F7C"></i>Actually available</div>
+  </div>
+  <div class="brace">
+    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#4E9F7C" stroke-width="2.4"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.2 3.2L17 9"/></svg>
+    <span>Clean books show you <b>what's really yours.</b></span>
+  </div>
+</div>
+
+<div class="list">
+  <div class="row r1"><div class="n">1</div><div><h3>Sales tax you've collected</h3><p>It belongs to the state, not your business.</p></div></div>
+  <div class="row r2"><div class="n">2</div><div><h3>Bills you haven't paid yet</h3><p>The money is already spoken for.</p></div></div>
+  <div class="row r3"><div class="n">3</div><div><h3>Loan payments &amp; owner draws</h3><p>They reduce cash but aren't business expenses.</p></div></div>
+  <div class="row r4"><div class="n">4</div><div><h3>Invoices not yet paid</h3><p>Accrual books count sales before cash arrives.</p></div></div>
+</div>
+
+<div class="cta">
+  <div class="l">Know your real numbers every month.<small>Bookkeeping &amp; financial reporting for U.S. small businesses</small></div>
+  <div class="btn">Let's Talk →</div>
+</div>
+
+<div class="ftr">
+  <div class="svc">
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h6"/></svg>Bookkeeping Services</span>
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>QuickBooks Support</span>
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Financial Reporting</span>
+  </div>
+  <div class="contact">
+    <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>www.accountingharbor.com</span>
+    <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 013 5a2 2 0 012-2z"/></svg>+1 646-814-3467</span>
+  </div>
+</div>
+</body></html>
