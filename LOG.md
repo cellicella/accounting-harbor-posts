@@ -4,3 +4,4 @@
 |---|---|---|---|---|
 | 1 | Three Reports to Review Before Your Next Business Decision | posts/day01-three-reports.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-01 19:39 |
 | 2 | Your Bank Balance Is Not Your Profit (4 reasons they don't match) | posts/day02-bank-balance-vs-profit.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-02 |
+| 3 | Where Is Your Business Money Going? (VIDEO reel, 4 money leaks) | videos/day03-where-money-goes.mp4 | Instagram Reel, Facebook Reel, LinkedIn video | 2026-12-03 20:23 |
