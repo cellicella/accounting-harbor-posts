@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--navy:#0E2A4D;--navy2:#163A66;--gold:#C49A4A;--gold2:#E2C27F;--cream:#FBF7F0;--mint:#D8F0E4;--mintD:#4E9F7C;--lav:#E6E0F5;--pink:#F8DDE3;--pinkD:#D9849A;--sand:#FBE9C9}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:var(--cream);font-family:Inter,sans-serif;color:var(--navy);position:relative}
+.abs{position:absolute}
+#logo{left:50%;top:150px;height:118px;transform:translateX(-50%)}
+.scene{position:absolute;inset:0;opacity:0;transform:translateY(80px)}
+.eyebrow{font:600 28px Montserrat;letter-spacing:6px;color:var(--gold);text-transform:uppercase;text-align:center;width:100%}
+.big{font:800 108px/1.04 Montserrat;letter-spacing:-2.5px;text-align:center;width:100%}
+.big em,.mid em{font-style:normal;color:var(--gold)}
+.mid{font:800 80px/1.1 Montserrat;letter-spacing:-1.5px;text-align:center;width:100%}
+.body{font:500 38px/1.4 Inter;color:#3A4D66;text-align:center;width:100%}
+/* sign card */
+.sign{position:absolute;left:90px;right:90px;top:560px;height:860px;border-radius:44px;background:#fff;box-shadow:0 50px 90px -40px rgba(14,42,77,.45),0 10px 30px rgba(14,42,77,.08);overflow:hidden;opacity:0}
+.sign .num{height:400px;background:linear-gradient(150deg,var(--navy),var(--navy2));position:relative;display:flex;align-items:center;justify-content:center}
+.sign .num:after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold))}
+.sign .num span{font:800 300px/1 Montserrat;color:var(--gold2);letter-spacing:-10px}
+.sign .num small{position:absolute;top:36px;left:44px;font:700 26px Montserrat;letter-spacing:5px;color:rgba(255,255,255,.65)}
+.sign .ic{position:absolute;right:44px;top:290px;width:150px;height:150px;border-radius:40px;display:flex;align-items:center;justify-content:center;border:6px solid #fff;box-shadow:0 14px 30px rgba(14,42,77,.25)}
+.sign .txt{padding:90px 60px 0}
+.sign h3{font:800 58px/1.12 Montserrat;color:var(--navy)}
+.sign p{font:400 36px/1.4 Inter;color:#4A5B72;margin-top:22px}
+.dots{left:0;right:0;top:1480px;display:flex;justify-content:center;gap:22px}
+.dots i{width:22px;height:22px;border-radius:50%;background:rgba(14,42,77,.15);display:block}
+.chk{display:flex;align-items:center;gap:26px;font:700 42px Montserrat;color:var(--navy)}
+.chk b{flex:none;width:76px;height:76px;border-radius:50%;background:var(--mintD);display:flex;align-items:center;justify-content:center}
+</style></head><body>
+<svg class="abs" style="left:0;top:0" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <path d="M0 0 H1080 V60 C800 110 300 20 0 70Z" fill="#0E2A4D"/>
+  <path d="M0 86 C300 36 800 126 1080 76" fill="none" stroke="#C49A4A" stroke-width="4"/>
+  <circle cx="1000" cy="520" r="220" fill="#C49A4A" opacity=".06"/>
+  <circle cx="60" cy="1640" r="240" fill="#0E2A4D" opacity=".04"/>
+</svg>
+<img id="logo" class="abs" src="assets/logo.png">
+
+<!-- S1 hook -->
+<div class="scene" id="s1">
+  <div class="eyebrow abs" id="h0" style="top:500px">Bookkeeping Check-Up</div>
+  <div class="big abs" id="h1" style="top:590px"><em>5 Signs</em></div>
+  <div class="big abs" id="h2" style="top:710px">Your Books</div>
+  <div class="big abs" id="h3" style="top:830px">Need Attention</div>
+  <svg class="abs" id="ledger" style="left:330px;top:1040px" width="420" height="360" viewBox="0 0 420 360">
+    <path d="M40 60 Q120 30 210 60 V320 Q120 290 40 320Z" fill="#fff" stroke="#0E2A4D" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M380 60 Q300 30 210 60 V320 Q300 290 380 320Z" fill="#fff" stroke="#0E2A4D" stroke-width="8" stroke-linejoin="round"/>
+    <g stroke="#B9AADF" stroke-width="10" stroke-linecap="round"><path d="M75 110h100M75 150h80M75 190h100M75 230h60"/></g>
+    <g stroke="#8FD3B3" stroke-width="10" stroke-linecap="round"><path d="M245 110h100M245 150h70M245 190h100M245 230h85"/></g>
+    <g id="warn"><circle cx="340" cy="70" r="58" fill="#C49A4A" stroke="#FBF7F0" stroke-width="8"/><path d="M340 40v38" stroke="#0E2A4D" stroke-width="12" stroke-linecap="round"/><circle cx="340" cy="100" r="7" fill="#0E2A4D"/></g>
+  </svg>
+  <div class="body abs" id="h4" style="top:1450px">How many sound familiar?</div>
+</div>
+
+<!-- S2 signs -->
+<div class="scene" id="s2">
+  <div class="sign" id="g1"><div class="num"><small>SIGN</small><span>1</span></div><div class="ic" style="background:var(--pink)"><svg width="74" height="74" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/><path d="M17 4l4 4M21 4l-4 4"/></svg></div>
+    <div class="txt"><h3>You don't know last month's profit</h3><p>If you can't say whether you made money, your books are behind.</p></div></div>
+  <div class="sign" id="g2"><div class="num"><small>SIGN</small><span>2</span></div><div class="ic" style="background:var(--lav)"><svg width="74" height="74" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><path d="M3 10l9-6 9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/></svg></div>
+    <div class="txt"><h3>Your bank and books don't match</h3><p>Accounts that aren't reconciled can hide errors and missing transactions.</p></div></div>
+  <div class="sign" id="g3"><div class="num"><small>SIGN</small><span>3</span></div><div class="ic" style="background:var(--sand)"><svg width="74" height="74" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></div>
+    <div class="txt"><h3>Receipts are piling up</h3><p>Unrecorded expenses mean your reports aren't telling the full story.</p></div></div>
+  <div class="sign" id="g4"><div class="num"><small>SIGN</small><span>4</span></div><div class="ic" style="background:var(--mint)"><svg width="74" height="74" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+    <div class="txt"><h3>Cash shortfalls catch you off guard</h3><p>Bills and payroll keep surprising you, even when sales look good.</p></div></div>
+  <div class="sign" id="g5"><div class="num"><small>SIGN</small><span>5</span></div><div class="ic" style="background:var(--pink)"><svg width="74" height="74" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="M8 2v4M16 2v4M4 10h16"/></svg></div>
+    <div class="txt"><h3>Tax season means a scramble</h3><p>You spend days digging up records your preparer needs.</p></div></div>
+  <div class="dots abs" id="dots"><i></i><i></i><i></i><i></i><i></i></div>
+</div>
+
+<!-- S3 fix -->
+<div class="scene" id="s3">
+  <div class="mid abs" id="f1" style="top:460px">Sound familiar?</div>
+  <div class="mid abs" id="f2" style="top:560px"><em>It's fixable.</em></div>
+  <div class="abs" style="left:150px;right:120px;top:780px;display:flex;flex-direction:column;gap:56px">
+    <div class="chk" id="c1"><b><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></b>Monthly bookkeeping</div>
+    <div class="chk" id="c2"><b><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></b>Bank &amp; card reconciliation</div>
+    <div class="chk" id="c3"><b><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></b>Clear monthly reports</div>
+    <div class="chk" id="c4"><b><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></b>Tax-ready records</div>
+  </div>
+</div>
+
+<!-- S4 CTA -->
+<div class="scene" id="s4">
+  <div class="abs" id="k0" style="left:70px;right:70px;top:420px;height:1130px;border-radius:48px;background:linear-gradient(160deg,#0E2A4D,#163A66);box-shadow:0 50px 90px -40px rgba(14,42,77,.6)"></div>
+  <div class="eyebrow abs" id="k1" style="top:520px;color:#E2C27F">Accounting Harbor</div>
+  <div class="big abs" id="k2" style="top:590px;color:#fff;font-size:96px">Get your books</div>
+  <div class="big abs" id="k3" style="top:695px;color:#fff;font-size:96px">back <em>on track.</em></div>
+  <div class="body abs" id="k4" style="top:850px;color:#C9D3E0">Bookkeeping, reconciliation &amp; financial<br>reporting for U.S. small businesses.</div>
+  <div class="abs" id="k5" style="left:150px;right:150px;top:1040px;height:2px;background:rgba(226,194,127,.5)"></div>
+  <div class="abs" id="k6" style="left:0;right:0;top:1100px;text-align:center;font:700 46px Inter;color:#fff">www.accountingharbor.com</div>
+  <div class="abs" id="k7" style="left:0;right:0;top:1180px;text-align:center;font:500 40px Inter;color:#E2C27F">+1 646-814-3467</div>
+  <div class="abs" id="k8" style="left:0;right:0;top:1290px;display:flex;justify-content:center"><div id="btn" style="padding:22px 56px;border-radius:50px;background:linear-gradient(135deg,#E2C27F,#C49A4A);font:800 38px Montserrat;color:#0E2A4D">Let's Talk →</div></div>
+</div>
+
+<script>
+const C=x=>Math.max(0,Math.min(1,x)), eo=x=>1-Math.pow(1-C(x),3);
+const eb=x=>{x=C(x);const c1=1.5,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const a=(t,s,d)=>eo((t-s)/d), $=id=>document.getElementById(id);
+const S=[["s1",0,3.6],["s2",3.6,17.4],["s3",17.4,21.0],["s4",21.0,25.5]];
+function up(el,p,d=60){el.style.opacity=p;el.style.transform=`translateY(${(1-p)*d}px)`}
+function setTime(t){
+  for(const [id,s,e] of S){const fi=id==="s1"?1:a(t,s,0.35),fo=id==="s4"?1:1-a(t,e-0.3,0.3);$(id).style.opacity=(t>=s-0.01&&t<e)?Math.min(fi,fo):0}
+  $("logo").style.opacity=a(t,0,0.6);
+  let l=t;
+  up($("h0"),a(l,0.15,0.5));
+  ["h1","h2","h3"].forEach((id,i)=>{const p=a(l,0.3+i*0.18,0.55);const el=$(id);el.style.opacity=p;el.style.transform=`translateY(${(1-p)*80}px)`});
+  const lp=eb((l-0.9)/0.6);$("ledger").style.opacity=C((l-0.9)/0.2);$("ledger").style.transform=`scale(${0.6+0.4*lp})`;
+  const wp=eb((l-1.5)/0.5);$("warn").style.transformOrigin="340px 70px";$("warn").style.transform=`scale(${wp}) rotate(${Math.sin(Math.max(0,l-2)*6)*6}deg)`;
+  up($("h4"),a(l,1.9,0.5));
+  // S2 signs: each 2.76s
+  l=t-3.6; const D=2.76;
+  for(let i=0;i<5;i++){
+    const s=i*D, el=$("g"+(i+1));
+    const pin=a(l,s,0.45), pout=a(l,s+D-0.35,0.35);
+    const last=i===4;
+    const op=Math.min(pin, last?1:1-pout);
+    el.style.opacity=(l>=s-0.01&&(last||l<s+D))?op:0;
+    el.style.transform=`translateX(${(1-pin)*160 - (last?0:pout*160)}px) rotate(${(1-pin)*3}deg)`;
+    const num=el.querySelector('.num span'); num.style.transform=`scale(${0.6+0.4*eb((l-s-0.1)/0.5)})`;
+    $("dots").children[i].style.background = l>=s ? "#C49A4A" : "rgba(14,42,77,.15)";
+    $("dots").children[i].style.transform = (l>=s && (last||l<s+D)) ? "scale(1.4)" : "scale(1)";
+  }
+  // S3
+  l=t-17.4;
+  up($("f1"),a(l,0.15,0.5));up($("f2"),a(l,0.45,0.5));
+  ["c1","c2","c3","c4"].forEach((id,i)=>{const p=a(l,0.9+i*0.4,0.45);const el=$(id);el.style.opacity=p;el.style.transform=`translateX(${(1-p)*-80}px)`;el.querySelector('b').style.transform=`scale(${eb((l-0.95-i*0.4)/0.4)})`});
+  // S4
+  l=t-21.0;
+  const kp=a(l,0.0,0.6);$("k0").style.opacity=kp;$("k0").style.transform=`scale(${0.94+0.06*kp})`;
+  up($("k1"),a(l,0.3,0.5));up($("k2"),a(l,0.45,0.5),70);up($("k3"),a(l,0.6,0.5),70);up($("k4"),a(l,0.9,0.5));
+  $("k5").style.opacity=a(l,1.2,0.4);$("k5").style.transform=`scaleX(${a(l,1.2,0.6)})`;
+  up($("k6"),a(l,1.4,0.5));up($("k7"),a(l,1.6,0.5));up($("k8"),a(l,1.9,0.5),40);
+  $("btn").style.transform=`scale(${l>2.6?1+0.04*Math.sin((l-2.6)*5):1})`;
+}
+setTime(0);
+</script>
+</body></html>
