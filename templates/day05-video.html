@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--navy:#0B2342;--navy2:#163A66;--gold:#C49A4A;--gold2:#E2C27F;--cream:#FBF7F0;--mint:#8FD3B3;--pink:#E7A6B6}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,#18406F 0%,#0B2342 60%,#081A33 100%);font-family:Inter,sans-serif;color:#fff;position:relative}
+.abs{position:absolute}
+#plate{left:50%;top:120px;width:470px;height:150px;margin-left:-235px;border-radius:30px;background:#FBF7F0;box-shadow:0 20px 40px rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center}
+#plate img{height:104px}
+#grid{left:0;top:0;opacity:.07}
+.scene{position:absolute;inset:0;opacity:0;transform:translateY(60px)}
+.eyebrow{font:600 28px Montserrat;letter-spacing:6px;color:var(--gold2);text-transform:uppercase;text-align:center;width:100%}
+.big{font:800 104px/1.05 Montserrat;letter-spacing:-2.5px;text-align:center;width:100%}
+.big em,.mid em{font-style:normal;color:var(--gold2)}
+.mid{font:800 76px/1.1 Montserrat;letter-spacing:-1.5px;text-align:center;width:100%}
+.body{font:500 36px/1.4 Inter;color:#C9D3E0;text-align:center;width:100%}
+.step{position:absolute;left:250px;right:80px;height:170px;display:flex;flex-direction:column;justify-content:center}
+.step small{font:700 24px Montserrat;letter-spacing:4px;color:var(--gold2)}
+.step h3{font:700 44px/1.18 Montserrat;margin-top:8px}
+.node{position:absolute;left:150px;width:56px;height:56px;margin-left:-28px;border-radius:50%;background:#0B2342;border:6px solid var(--gold2);box-shadow:0 0 0 10px rgba(226,194,127,.12)}
+.tile{position:absolute;left:100px;right:100px;height:150px;border-radius:30px;background:rgba(255,255,255,.07);border:1.5px solid rgba(226,194,127,.45);display:flex;align-items:center;gap:30px;padding:0 36px;backdrop-filter:blur(2px)}
+.tile .ic{flex:none;width:90px;height:90px;border-radius:24px;background:linear-gradient(135deg,var(--gold2),var(--gold));display:flex;align-items:center;justify-content:center}
+.tile h3{font:700 40px/1.15 Montserrat}
+.tile p{font:400 27px Inter;color:#C9D3E0;margin-top:6px}
+</style></head><body>
+<svg id="grid" class="abs" width="1080" height="1920"><defs><pattern id="p" width="90" height="90" patternUnits="userSpaceOnUse"><path d="M90 0H0V90" fill="none" stroke="#fff" stroke-width="2"/></pattern></defs><rect width="1080" height="1920" fill="url(#p)"/></svg>
+<svg class="abs" style="left:0;top:0" width="1080" height="1920"><path d="M0 1840 C300 1790 760 1880 1080 1820" fill="none" stroke="#C49A4A" stroke-width="4" opacity=".7"/><circle cx="960" cy="380" r="240" fill="#E2C27F" opacity=".05"/></svg>
+<div id="plate" class="abs"><img src="assets/logo.png"></div>
+
+<!-- S1 hook with falling chart -->
+<div class="scene" id="s1">
+  <div class="eyebrow abs" id="a0" style="top:430px">Cash Flow Reality Check</div>
+  <div class="big abs" id="a1" style="top:510px">Cash flow</div>
+  <div class="big abs" id="a2" style="top:620px">problems don't</div>
+  <div class="big abs" id="a3" style="top:730px">happen <em>overnight.</em></div>
+  <svg class="abs" id="chart1" style="left:100px;top:930px;overflow:visible" width="880" height="520" viewBox="0 0 880 520">
+    <defs><linearGradient id="fall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7A6B6" stop-opacity=".45"/><stop offset="1" stop-color="#E7A6B6" stop-opacity="0"/></linearGradient>
+    <clipPath id="clip1"><rect id="clipr1" x="0" y="0" width="0" height="520"/></clipPath></defs>
+    <g stroke="#fff" stroke-opacity=".12" stroke-width="2"><path d="M0 130H880M0 260H880M0 390H880"/></g>
+    <g clip-path="url(#clip1)">
+      <path d="M0 110 C110 100 170 140 250 150 C340 160 380 210 470 240 C560 270 600 330 690 370 C760 400 820 440 880 470 V520 H0Z" fill="url(#fall)"/>
+      <path d="M0 110 C110 100 170 140 250 150 C340 160 380 210 470 240 C560 270 600 330 690 370 C760 400 820 440 880 470" fill="none" stroke="#E7A6B6" stroke-width="10" stroke-linecap="round"/>
+    </g>
+    <circle id="dot1" cx="878" cy="470" r="18" fill="#E7A6B6" stroke="#0B2342" stroke-width="6"/>
+    <g id="lbls" font-family="Montserrat" font-weight="700" font-size="24" fill="#C9D3E0" letter-spacing="3"><text x="10" y="510">WEEK 1</text><text x="370" y="510">WEEK 6</text><text x="740" y="510">WEEK 12</text></g>
+  </svg>
+  <div class="body abs" id="a4" style="top:1480px">They build slowly, one week at a time.</div>
+</div>
+
+<!-- S2 timeline -->
+<div class="scene" id="s2">
+  <div class="mid abs" id="b0" style="top:400px">How it <em>usually</em> starts</div>
+  <svg class="abs" style="left:0;top:0" width="1080" height="1920"><line id="tline" x1="150" y1="610" x2="150" y2="1450" stroke="#E2C27F" stroke-width="6" stroke-linecap="round" stroke-dasharray="840" stroke-dashoffset="840" opacity=".6"/></svg>
+  <div class="node" id="n1" style="top:647px"></div><div class="step" id="t1" style="top:590px"><small>STEP 1</small><h3>Invoices go out late</h3></div>
+  <div class="node" id="n2" style="top:867px"></div><div class="step" id="t2" style="top:810px"><small>STEP 2</small><h3>Customers take longer to pay</h3></div>
+  <div class="node" id="n3" style="top:1087px"></div><div class="step" id="t3" style="top:1030px"><small>STEP 3</small><h3>Bills get paid from whatever is in the bank</h3></div>
+  <div class="node" id="n4" style="top:1307px;border-color:#E7A6B6;box-shadow:0 0 0 10px rgba(231,166,182,.18)"></div><div class="step" id="t4" style="top:1250px"><small style="color:#E7A6B6">STEP 4</small><h3>Suddenly, payroll feels tight</h3></div>
+</div>
+
+<!-- S3 catch it early -->
+<div class="scene" id="s3">
+  <div class="mid abs" id="c0" style="top:400px">The fix? <em>Catch it early.</em></div>
+  <svg class="abs" id="chart2" style="left:140px;top:540px;overflow:visible" width="800" height="300" viewBox="0 0 800 300">
+    <defs><clipPath id="clip2"><rect id="clipr2" x="0" y="0" width="0" height="300"/></clipPath>
+    <linearGradient id="rise" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FD3B3" stop-opacity=".45"/><stop offset="1" stop-color="#8FD3B3" stop-opacity="0"/></linearGradient></defs>
+    <g clip-path="url(#clip2)">
+      <path d="M0 240 C120 250 180 200 280 180 C380 160 440 120 540 100 C640 80 700 50 800 40 V300 H0Z" fill="url(#rise)"/>
+      <path d="M0 240 C120 250 180 200 280 180 C380 160 440 120 540 100 C640 80 700 50 800 40" fill="none" stroke="#8FD3B3" stroke-width="10" stroke-linecap="round"/>
+    </g>
+    <circle id="dot2" cx="800" cy="40" r="18" fill="#8FD3B3" stroke="#0B2342" stroke-width="6"/>
+  </svg>
+  <div class="tile" id="d1" style="top:900px"><div class="ic"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#0B2342" stroke-width="2.2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><div><h3>Monthly cash flow review</h3><p>See problems weeks before they hit</p></div></div>
+  <div class="tile" id="d2" style="top:1080px"><div class="ic"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#0B2342" stroke-width="2.2"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></div><div><h3>Receivables follow-up</h3><p>Follow up so customers pay sooner</p></div></div>
+  <div class="tile" id="d3" style="top:1260px"><div class="ic"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#0B2342" stroke-width="2.2"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="M8 2v4M16 2v4M4 10h16"/></svg></div><div><h3>Payables planning</h3><p>Pay bills on schedule, no surprises</p></div></div>
+</div>
+
+<!-- S4 CTA -->
+<div class="scene" id="s4">
+  <div class="abs" id="e0" style="left:80px;right:80px;top:420px;height:1110px;border-radius:48px;background:#FBF7F0;box-shadow:0 50px 100px -30px rgba(0,0,0,.55)"></div>
+  <div class="eyebrow abs" id="e1" style="top:510px;color:#C49A4A">Stay ahead of cash flow</div>
+  <div class="big abs" id="e2" style="top:580px;color:#0B2342;font-size:92px">See cash</div>
+  <div class="big abs" id="e3" style="top:680px;color:#0B2342;font-size:92px"><span style="color:#C49A4A">problems coming.</span></div>
+  <div class="body abs" id="e4" style="top:830px;color:#3A4D66">Bookkeeping, AR/AP management &amp; cash flow<br>reporting for U.S. small businesses.</div>
+  <div class="abs" id="e5" style="left:110px;right:110px;top:1010px;height:300px;border-radius:34px;background:linear-gradient(150deg,#0B2342,#163A66);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px">
+    <div style="font:700 44px Inter;color:#fff">www.accountingharbor.com</div>
+    <div style="font:500 38px Inter;color:#E2C27F">+1 646-814-3467</div>
+    <div id="btn" style="margin-top:10px;padding:18px 50px;border-radius:50px;background:linear-gradient(135deg,#E2C27F,#C49A4A);font:800 34px Montserrat;color:#0B2342">Let's Talk →</div>
+  </div>
+  <div class="abs" id="e6" style="left:0;right:0;top:1370px;text-align:center;font:600 23px Montserrat;color:#6B7A8F;letter-spacing:2px">BOOKKEEPING · FINANCIAL REPORTING · QUICKBOOKS</div>
+</div>
+
+<script>
+const C=x=>Math.max(0,Math.min(1,x)), eo=x=>1-Math.pow(1-C(x),3), eio=x=>{x=C(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const eb=x=>{x=C(x);const c1=1.5,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const a=(t,s,d)=>eo((t-s)/d), $=id=>document.getElementById(id);
+const S=[["s1",0,4.2],["s2",4.2,13.4],["s3",13.4,19.6],["s4",19.6,25.0]];
+function up(el,p,d=60){el.style.opacity=p;el.style.transform=`translateY(${(1-p)*d}px)`}
+function setTime(t){
+  for(const [id,s,e] of S){const fi=id==="s1"?1:a(t,s,0.35),fo=id==="s4"?1:1-a(t,e-0.3,0.3);$(id).style.opacity=(t>=s-0.01&&t<e)?Math.min(fi,fo):0}
+  const pp=eb(t/0.7);$("plate").style.opacity=C(t/0.3);$("plate").style.transform=`scale(${0.85+0.15*pp})`;
+  $("grid").style.transform=`translateY(${-(t*12)%90}px)`;
+  let l=t;
+  up($("a0"),a(l,0.15,0.5));
+  ["a1","a2","a3"].forEach((id,i)=>up($(id),a(l,0.3+i*0.18,0.55),80));
+  const cp=eio((l-1.0)/1.8);$("clipr1").setAttribute("width",880*cp);
+  // dot follows approx end
+  $("dot1").style.opacity=cp>0.98?1:0; $("dot1").style.transform=`scale(${eb((l-2.8)/0.4)})`;$("dot1").style.transformOrigin="880px 470px";
+  $("lbls").style.opacity=a(l,1.0,0.5);
+  up($("a4"),a(l,2.6,0.5));
+  // S2
+  l=t-4.2;
+  up($("b0"),a(l,0.15,0.5));
+  $("tline").style.strokeDashoffset=840*(1-eio((l-0.5)/7.0));
+  for(let i=1;i<=4;i++){const s=0.6+(i-1)*1.9;const p=a(l,s,0.5);const st=$("t"+i);st.style.opacity=p;st.style.transform=`translateX(${(1-p)*80}px)`;const n=$("n"+i);n.style.opacity=C((l-s)/0.2);n.style.transform=`scale(${eb((l-s)/0.45)})`}
+  // S3
+  l=t-13.4;
+  up($("c0"),a(l,0.15,0.5));
+  const rp=eio((l-0.5)/1.4);$("clipr2").setAttribute("width",800*rp);$("dot2").style.opacity=rp>0.98?1:0;
+  ["d1","d2","d3"].forEach((id,i)=>{const p=a(l,1.6+i*0.55,0.5);const el=$(id);el.style.opacity=p;el.style.transform=`translateY(${(1-p)*60}px) scale(${0.96+0.04*p})`});
+  // S4
+  l=t-19.6;
+  const kp=a(l,0,0.6);$("e0").style.opacity=kp;$("e0").style.transform=`scale(${0.92+0.08*kp})`;
+  up($("e1"),a(l,0.3,0.5));up($("e2"),a(l,0.45,0.5),70);up($("e3"),a(l,0.6,0.5),70);up($("e4"),a(l,0.9,0.5));
+  up($("e5"),a(l,1.3,0.6),80);up($("e6"),a(l,1.8,0.5),30);
+  $("btn").style.transform=`scale(${l>2.4?1+0.045*Math.sin((l-2.4)*5):1})`;
+}
+setTime(0);
+</script>
+</body></html>
