@@ -6,3 +6,4 @@
 | 2 | Your Bank Balance Is Not Your Profit (4 reasons they don't match) | posts/day02-bank-balance-vs-profit.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-02 |
 | 3 | Where Is Your Business Money Going? (VIDEO reel, 4 money leaks) | videos/day03-where-money-goes.mp4 | Instagram Reel, Facebook Reel, LinkedIn video | 2026-12-03 20:23 |
 | 4 | 5 Signs Your Books Need Attention (VIDEO, countdown format) | videos/day04-5-signs-books-need-attention.mp4 | Instagram Reel, Facebook Reel, LinkedIn video | 2026-12-04 22:55 |
+| 5 | Cash Flow Problems Don't Happen Overnight (VIDEO, dark navy theme, falling/rising chart + timeline) | videos/day05-cash-flow-problems.mp4 | Instagram Reel, Facebook Reel, LinkedIn video | 2026-12-05 22:51 |
