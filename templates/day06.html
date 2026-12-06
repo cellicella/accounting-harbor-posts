@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--navy:#0E2A4D;--navy2:#163A66;--gold:#C49A4A;--gold2:#E2C27F;--cream:#FBF7F0;--mint:#D8F0E4;--mintD:#4E9F7C;--lav:#E6E0F5;--pink:#F8DDE3;--pinkD:#D9849A;--sand:#FBE9C9}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:var(--cream);font-family:Inter,sans-serif;color:var(--navy);position:relative}
+.abs{position:absolute}
+.logo{position:absolute;left:64px;top:50px;height:100px}
+.eyebrow{position:absolute;left:64px;top:210px;font:600 21px Montserrat;letter-spacing:4px;color:var(--gold);text-transform:uppercase;display:flex;align-items:center;gap:14px}
+.eyebrow:before{content:"";width:46px;height:3px;background:var(--gold);border-radius:2px}
+h1{position:absolute;left:64px;right:64px;top:248px;font:800 70px/1.06 Montserrat;letter-spacing:-1.5px}
+h1 em{font-style:normal;color:var(--gold)}
+.sub{position:absolute;left:64px;right:64px;top:412px;font:500 27px/1.4 Inter;color:#3A4D66}
+.sub b{color:var(--navy)}
+/* aging card */
+.aging{position:absolute;left:64px;right:64px;top:486px;height:300px;border-radius:26px;background:#fff;border:1px solid rgba(196,154,74,.5);box-shadow:0 26px 50px -24px rgba(14,42,77,.35);padding:26px 34px;overflow:hidden}
+.aging .hd{display:flex;align-items:center;justify-content:space-between}
+.aging .hd .t{display:flex;align-items:center;gap:14px}
+.aging .hd .ic{width:46px;height:46px;border-radius:13px;background:var(--navy);display:flex;align-items:center;justify-content:center}
+.aging .hd .lbl{font:700 14px Montserrat;letter-spacing:2.5px;color:#6B7A8F}
+.aging .hd .ttl{font:600 25px Lora}
+.tag{font:700 16px Montserrat;letter-spacing:1px;color:#fff;background:var(--pinkD);padding:8px 16px;border-radius:20px}
+.bars{margin-top:22px;display:flex;flex-direction:column;gap:11px}
+.bar{display:flex;align-items:center;gap:16px}
+.bar span{width:150px;font:600 17px Montserrat;color:#3A4D66;flex:none}
+.bar div{height:24px;border-radius:12px}
+.bar i{font:italic 500 15px Inter;color:#8A97A8;margin-left:4px}
+/* tips */
+.tips{position:absolute;left:64px;right:64px;top:808px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tip{background:#fff;border-radius:22px;padding:20px 22px;display:flex;gap:16px;align-items:center;border:1px solid rgba(14,42,77,.08);box-shadow:0 12px 24px -14px rgba(14,42,77,.28);height:128px}
+.tip .n{flex:none;width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--gold2),var(--gold));display:flex;align-items:center;justify-content:center;font:800 22px Montserrat;color:var(--navy)}
+.tip h3{font:700 22px/1.2 Montserrat}
+.tip p{font:400 17px/1.35 Inter;color:#4A5B72;margin-top:5px}
+.tipshead{position:absolute;left:64px;top:780px;font:700 17px Montserrat;letter-spacing:3px;color:var(--gold);display:none}
+.cta{position:absolute;left:64px;right:64px;top:1110px;height:82px;border-radius:41px;background:var(--navy);display:flex;align-items:center;justify-content:space-between;padding:0 11px 0 34px;box-shadow:0 14px 28px -12px rgba(14,42,77,.45)}
+.cta .l{font:600 23px Montserrat;color:#fff}
+.cta .l small{display:block;font:400 16px Inter;color:var(--gold2);margin-top:3px}
+.cta .btn{height:60px;padding:0 28px;border-radius:30px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);font:800 20px Montserrat;display:flex;align-items:center}
+.ftr{position:absolute;left:0;right:0;bottom:0;height:130px;background:var(--navy)}
+.ftr:before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold))}
+.svc{position:absolute;top:26px;left:0;right:0;display:flex;justify-content:center;gap:34px;font:600 19px Montserrat;color:#fff}
+.svc span,.contact span{display:flex;align-items:center;gap:9px}
+.contact{position:absolute;top:76px;left:0;right:0;display:flex;justify-content:center;gap:46px;font:500 22px Inter;color:var(--gold2)}
+</style></head><body>
+<svg class="abs" style="left:0;top:0" width="1080" height="200" viewBox="0 0 1080 200">
+  <path d="M760 0 H1080 V170 C1000 150 900 90 830 40 C800 20 780 10 760 0Z" fill="#0E2A4D"/>
+  <path d="M720 0 C760 50 820 100 900 140 C960 168 1020 186 1080 192" fill="none" stroke="#C49A4A" stroke-width="4"/>
+  <!-- invoice icon in corner -->
+  <g transform="translate(948 30)"><rect x="0" y="0" width="70" height="88" rx="10" fill="#FBF7F0"/><path d="M14 22h42M14 38h42M14 54h26" stroke="#0E2A4D" stroke-width="5" stroke-linecap="round"/><circle cx="56" cy="74" r="17" fill="#D9849A" stroke="#0E2A4D" stroke-width="4"/><path d="M56 66v9l5 4" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/></g>
+</svg>
+<img class="logo" src="assets/logo.png">
+
+<div class="eyebrow">Accounts Receivable</div>
+<h1>Are Your Customers<br>Paying You <em>on Time?</em></h1>
+<div class="sub">Every overdue invoice is <b>money you've earned but can't use.</b></div>
+
+<div class="aging">
+  <div class="hd">
+    <div class="t"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></div>
+      <div><div class="lbl">UNPAID INVOICES</div><div class="ttl">Receivables Aging</div></div></div>
+    <div class="tag">The older it gets, the harder it is to collect</div>
+  </div>
+  <div class="bars">
+    <div class="bar"><span>Current</span><div style="width:520px;background:linear-gradient(90deg,#8FD3B3,#4E9F7C)"></div></div>
+    <div class="bar"><span>1–30 days</span><div style="width:390px;background:#C9E3B5"></div></div>
+    <div class="bar"><span>31–60 days</span><div style="width:270px;background:#F0D49A"></div></div>
+    <div class="bar"><span>61–90 days</span><div style="width:180px;background:#EDB5A5"></div></div>
+    <div class="bar"><span>90+ days</span><div style="width:120px;background:#D9849A"></div><i>follow up now</i></div>
+  </div>
+</div>
+
+<div class="tips">
+  <div class="tip"><div class="n">1</div><div><h3>Invoice right away</h3><p>Send invoices as soon as the work is done.</p></div></div>
+  <div class="tip"><div class="n">2</div><div><h3>Set clear terms</h3><p>Due dates and late policies, agreed upfront.</p></div></div>
+  <div class="tip"><div class="n">3</div><div><h3>Make paying easy</h3><p>Offer online and card payment options.</p></div></div>
+  <div class="tip"><div class="n">4</div><div><h3>Follow up consistently</h3><p>Polite reminders before and after due dates.</p></div></div>
+</div>
+
+<div class="cta">
+  <div class="l">Let us track and follow up on your invoices.<small>Accounts receivable management for U.S. small businesses</small></div>
+  <div class="btn">Let's Talk →</div>
+</div>
+
+<div class="ftr">
+  <div class="svc">
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h6"/></svg>Bookkeeping Services</span>
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>QuickBooks Support</span>
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Financial Reporting</span>
+  </div>
+  <div class="contact">
+    <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>www.accountingharbor.com</span>
+    <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 013 5a2 2 0 012-2z"/></svg>+1 646-814-3467</span>
+  </div>
+</div>
+</body></html>
