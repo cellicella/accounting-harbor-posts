@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--navy:#0E2A4D;--navy2:#163A66;--gold:#C49A4A;--gold2:#E2C27F;--cream:#FBF7F0;--mint:#D8F0E4;--mintD:#4E9F7C;--lav:#E6E0F5;--lavD:#8C7BC4;--pink:#F8DDE3;--pinkD:#D9849A;--sand:#FBE9C9}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:linear-gradient(180deg,#FBF7F0 0%,#F3EEF9 100%);font-family:Inter,sans-serif;color:var(--navy);position:relative}
+.abs{position:absolute}
+#logo{left:50%;top:150px;height:118px;transform:translateX(-50%)}
+.scene{position:absolute;inset:0;opacity:0;transform:translateY(70px)}
+.eyebrow{font:600 28px Montserrat;letter-spacing:6px;color:var(--gold);text-transform:uppercase;text-align:center;width:100%}
+.big{font:800 108px/1.04 Montserrat;letter-spacing:-2.5px;text-align:center;width:100%}
+.big em,.mid em{font-style:normal;color:var(--gold)}
+.mid{font:800 76px/1.1 Montserrat;letter-spacing:-1.5px;text-align:center;width:100%}
+.body{font:500 36px/1.4 Inter;color:#3A4D66;text-align:center;width:100%}
+.pill{position:absolute;left:150px;right:150px;height:150px;border-radius:75px;background:#fff;display:flex;align-items:center;gap:28px;padding:0 40px;box-shadow:0 20px 40px -20px rgba(14,42,77,.35);border:2px solid var(--pink)}
+.pill b{flex:none;width:90px;height:90px;border-radius:50%;background:var(--pinkD);display:flex;align-items:center;justify-content:center}
+.pill span{font:700 42px/1.15 Montserrat}
+/* calendar */
+.cal{position:absolute;left:110px;right:110px;top:560px;height:640px;border-radius:36px;background:#fff;box-shadow:0 40px 70px -30px rgba(14,42,77,.4);overflow:hidden;border:1px solid rgba(196,154,74,.5)}
+.cal .top{height:110px;background:linear-gradient(135deg,var(--navy),var(--navy2));display:flex;align-items:center;justify-content:space-between;padding:0 44px;position:relative}
+.cal .top:after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold))}
+.cal .top span{font:600 44px Lora;color:#fff}
+.cal .top small{font:700 22px Montserrat;letter-spacing:3px;color:var(--gold2)}
+.dow{display:grid;grid-template-columns:repeat(7,1fr);padding:22px 30px 6px;font:700 22px Montserrat;color:#8A97A8;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;padding:10px 30px}
+.grid div{height:80px;border-radius:16px;background:#F6F3EE;position:relative;font:600 22px Inter;color:#6B7A8F;padding:8px 10px}
+.grid div.bill{background:#fff;border:3px solid var(--pinkD)}
+.grid div .chk{position:absolute;right:8px;bottom:8px;width:34px;height:34px;border-radius:50%;background:var(--mintD);display:flex;align-items:center;justify-content:center;opacity:0}
+.grid div .dot{position:absolute;right:10px;bottom:10px;width:26px;height:26px;border-radius:50%;background:var(--pinkD)}
+.steps{position:absolute;left:110px;right:110px;top:1240px;display:flex;flex-direction:column;gap:20px}
+.st{display:flex;align-items:center;gap:24px;font:700 38px Montserrat}
+.st i{flex:none;width:66px;height:66px;border-radius:20px;background:linear-gradient(135deg,var(--gold2),var(--gold));display:flex;align-items:center;justify-content:center;font:800 30px Montserrat;font-style:normal;color:var(--navy)}
+</style></head><body>
+<svg class="abs" style="left:0;top:0" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <path d="M0 0 H1080 V60 C800 110 300 20 0 70Z" fill="#0E2A4D"/>
+  <path d="M0 86 C300 36 800 126 1080 76" fill="none" stroke="#C49A4A" stroke-width="4"/>
+  <circle cx="1020" cy="600" r="220" fill="#8C7BC4" opacity=".07"/>
+  <circle cx="40" cy="1500" r="260" fill="#C49A4A" opacity=".06"/>
+</svg>
+<img id="logo" class="abs" src="assets/logo.png">
+
+<!-- S1 hook -->
+<div class="scene" id="s1">
+  <div class="eyebrow abs" id="a0" style="top:450px">Accounts Payable</div>
+  <div class="big abs" id="a1" style="top:530px">Never miss a</div>
+  <div class="big abs" id="a2" style="top:645px">vendor payment</div>
+  <div class="big abs" id="a3" style="top:760px"><em>again.</em></div>
+  <svg class="abs" id="bill" style="left:270px;top:940px;overflow:visible" width="540" height="566" viewBox="0 0 420 440">
+    <rect x="40" y="20" width="300" height="380" rx="26" fill="#fff" stroke="#0E2A4D" stroke-width="8"/>
+    <rect x="40" y="20" width="300" height="80" rx="26" fill="#0E2A4D"/><rect x="40" y="70" width="300" height="30" fill="#0E2A4D"/>
+    <text x="190" y="74" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="34" fill="#E2C27F" letter-spacing="4">INVOICE</text>
+    <g stroke="#B9AADF" stroke-width="12" stroke-linecap="round"><path d="M80 150h220M80 195h170M80 240h200M80 285h140"/></g>
+    <rect x="80" y="325" width="220" height="40" rx="12" fill="#F6F3EE"/>
+    <g id="stamp" transform="rotate(-14 230 250)"><rect x="110" y="200" width="250" height="100" rx="16" fill="none" stroke="#D9849A" stroke-width="10"/><text x="235" y="272" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="56" fill="#D9849A" letter-spacing="6">LATE</text></g>
+  </svg>
+</div>
+
+<!-- S2 cost -->
+<div class="scene" id="s2">
+  <div class="mid abs" id="b0" style="top:430px">A missed bill costs</div>
+  <div class="mid abs" id="b1" style="top:525px"><em>more than the bill.</em></div>
+  <div class="pill" id="p1" style="top:740px"><b><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><path d="M12 3v18M17 7H9.5a3 3 0 000 6h5a3 3 0 010 6H6"/></svg></b><span>Late fees &amp; penalties</span></div>
+  <div class="pill" id="p2" style="top:930px"><b><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><path d="M7 11l3-3 3 3 4-4M3 21l5-5"/><circle cx="12" cy="12" r="10"/></svg></b><span>Strained vendor relationships</span></div>
+  <div class="pill" id="p3" style="top:1120px"><b><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></b><span>Missed early-payment discounts</span></div>
+  <div class="body abs" id="b2" style="top:1330px">The fix is a simple system.</div>
+</div>
+
+<!-- S3 calendar system -->
+<div class="scene" id="s3">
+  <div class="mid abs" id="c0" style="top:420px">A simple <em>bill-pay system</em></div>
+  <div class="cal" id="cal">
+    <div class="top"><span>This Month</span><small>BILLS DUE</small></div>
+    <div class="dow"><span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span></div>
+    <div class="grid" id="grid"></div>
+  </div>
+  <div class="steps">
+    <div class="st" id="t1"><i>1</i>Track every vendor invoice</div>
+    <div class="st" id="t2"><i>2</i>Schedule by due date</div>
+    <div class="st" id="t3"><i>3</i>Review weekly before paying</div>
+  </div>
+</div>
+
+<!-- S4 CTA -->
+<div class="scene" id="s4">
+  <svg class="abs" id="ring" style="left:240px;top:400px" width="600" height="600" viewBox="0 0 600 600"><circle cx="300" cy="300" r="260" fill="#C49A4A" opacity=".10"/><circle cx="300" cy="300" r="200" fill="#C49A4A" opacity=".10"/>
+    <circle cx="300" cy="300" r="130" fill="#4E9F7C"/><path id="bigchk" d="M240 302l42 42 82-88" fill="none" stroke="#fff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="200" stroke-dashoffset="200"/></svg>
+  <div class="big abs" id="e1" style="top:1000px;font-size:88px">Bills on schedule.</div>
+  <div class="big abs" id="e2" style="top:1100px;font-size:88px">Cash flow <em>in view.</em></div>
+  <div class="abs" id="e3" style="left:110px;right:110px;top:1260px;height:270px;border-radius:34px;background:linear-gradient(150deg,#0E2A4D,#163A66);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;box-shadow:0 40px 70px -30px rgba(14,42,77,.55)">
+    <div style="font:600 24px Montserrat;letter-spacing:3px;color:#E2C27F">ACCOUNTS PAYABLE MANAGEMENT</div>
+    <div style="font:700 44px Inter;color:#fff">www.accountingharbor.com</div>
+    <div style="display:flex;align-items:center;gap:26px;margin-top:6px"><span style="font:500 36px Inter;color:#E2C27F">+1 646-814-3467</span><span id="btn" style="padding:14px 34px;border-radius:40px;background:linear-gradient(135deg,#E2C27F,#C49A4A);font:800 30px Montserrat;color:#0E2A4D">Let's Talk →</span></div>
+  </div>
+</div>
+
+<script>
+const C=x=>Math.max(0,Math.min(1,x)), eo=x=>1-Math.pow(1-C(x),3);
+const eb=x=>{x=C(x);const c1=1.6,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const a=(t,s,d)=>eo((t-s)/d), $=id=>document.getElementById(id);
+// build calendar: 35 cells, month starts on Tue
+const g=$("grid"); const bills=[5,9,13,17,22,26,30]; let cells=[];
+for(let i=0;i<35;i++){const d=i-1;const el=document.createElement('div');if(d>=1&&d<=31){el.textContent=d;if(bills.includes(d)){el.className='bill';el.innerHTML=d+'<span class="dot"></span><span class="chk"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>'}}else{el.style.background='transparent'}g.appendChild(el);cells.push([d,el])}
+const S=[["s1",0,4.0],["s2",4.0,10.4],["s3",10.4,18.6],["s4",18.6,24.0]];
+function up(el,p,d=60){el.style.opacity=p;el.style.transform=`translateY(${(1-p)*d}px)`}
+function setTime(t){
+  for(const [id,s,e] of S){const fi=id==="s1"?1:a(t,s,0.35),fo=id==="s4"?1:1-a(t,e-0.3,0.3);$(id).style.opacity=(t>=s-0.01&&t<e)?Math.min(fi,fo):0}
+  $("logo").style.opacity=a(t,0,0.6);
+  let l=t;
+  up($("a0"),a(l,0.15,0.5));["a1","a2","a3"].forEach((id,i)=>up($(id),a(l,0.3+i*0.18,0.55),80));
+  const bp=a(l,0.9,0.6);$("bill").style.opacity=bp;$("bill").style.transform=`translateY(${(1-bp)*80}px) rotate(${(1-bp)*-6}deg)`;
+  const sp=C((l-1.9)/0.35);const st=$("stamp");st.style.opacity=sp;st.style.transformOrigin="235px 250px";st.style.transform=`rotate(-14deg) scale(${1+ (1-eo(sp))*1.2})`;
+  // S2
+  l=t-4.0;
+  up($("b0"),a(l,0.15,0.5));up($("b1"),a(l,0.4,0.5));
+  ["p1","p2","p3"].forEach((id,i)=>{const p=eb((l-1.0-i*0.7)/0.5);const el=$(id);el.style.opacity=C((l-1.0-i*0.7)/0.2);el.style.transform=`scale(${0.7+0.3*p})`});
+  up($("b2"),a(l,3.4,0.5));
+  // S3
+  l=t-10.4;
+  up($("c0"),a(l,0.1,0.5));
+  const cp=a(l,0.3,0.6);$("cal").style.opacity=cp;$("cal").style.transform=`translateY(${(1-cp)*80}px)`;
+  cells.forEach(([d,el],i)=>{const p=a(l,0.5+i*0.02,0.3);el.style.opacity=p});
+  // dots pulse in after step1, checks after step2
+  bills.forEach((d,i)=>{const el=cells[d+1][1];const dot=el.querySelector('.dot'),chk=el.querySelector('.chk');
+    const dp=eb((l-1.6-i*0.12)/0.35);dot.style.transform=`scale(${dp})`;
+    const cp2=eb((l-3.9-i*0.22)/0.35);chk.style.opacity=C((l-3.9-i*0.22)/0.1);chk.style.transform=`scale(${cp2})`;
+    el.style.borderColor=(l>3.9+i*0.22)?'#4E9F7C':'#D9849A';});
+  ["t1","t2","t3"].forEach((id,i)=>{const p=a(l,1.3+i*1.9,0.5);const el=$(id);el.style.opacity=p;el.style.transform=`translateX(${(1-p)*-80}px)`});
+  // S4
+  l=t-18.6;
+  const rp=eb((l-0.1)/0.6);$("ring").style.opacity=C(l/0.25);$("ring").style.transform=`scale(${0.6+0.4*rp})`;
+  $("bigchk").style.strokeDashoffset=200*(1-a(l,0.5,0.6));
+  up($("e1"),a(l,0.8,0.5),70);up($("e2"),a(l,1.0,0.5),70);up($("e3"),a(l,1.5,0.6),80);
+  $("btn").style.display="inline-block";$("btn").style.transform=`scale(${l>2.4?1+0.05*Math.sin((l-2.4)*5):1})`;
+}
+setTime(0);
+</script>
+</body></html>
