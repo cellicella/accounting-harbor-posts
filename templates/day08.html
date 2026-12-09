@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--navy:#0E2A4D;--navy2:#163A66;--gold:#C49A4A;--gold2:#E2C27F;--cream:#FBF7F0;--mint:#8FD3B3;--mintD:#4E9F7C;--lav:#B9AADF;--pink:#E7A6B6;--pinkD:#D9849A}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:var(--cream);font-family:Inter,sans-serif;color:var(--navy);position:relative}
+.abs{position:absolute}
+/* navy top band variant */
+.band{position:absolute;left:0;right:0;top:0;height:470px;background:linear-gradient(160deg,#0E2A4D,#163A66)}
+.band:after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold))}
+.plate{position:absolute;left:64px;top:44px;width:330px;height:112px;border-radius:22px;background:var(--cream);display:flex;align-items:center;justify-content:center}
+.plate img{height:80px}
+.eyebrow{position:absolute;left:64px;top:200px;font:600 21px Montserrat;letter-spacing:4px;color:var(--gold2);text-transform:uppercase;display:flex;align-items:center;gap:14px}
+.eyebrow:before{content:"";width:46px;height:3px;background:var(--gold2);border-radius:2px}
+h1{position:absolute;left:64px;right:64px;top:240px;font:800 58px/1.1 Montserrat;letter-spacing:-1.5px;color:#fff}
+h1 em{font-style:normal;color:var(--gold2)}
+.sub{position:absolute;left:64px;right:64px;top:396px;font:500 25px Inter;color:#C9D3E0}
+/* statement card */
+.stmt{padding-top:24px !important;position:absolute;left:64px;right:64px;top:440px;height:552px;border-radius:28px;background:#fff;box-shadow:0 36px 70px -30px rgba(14,42,77,.45),0 8px 18px rgba(14,42,77,.08);border:1px solid rgba(196,154,74,.55);padding:30px 40px}
+.stmt .hd{display:flex;align-items:baseline;justify-content:space-between;border-bottom:2px solid #EFE8DC;padding-bottom:14px}
+.stmt .hd b{font:600 32px Lora}
+.stmt .hd small{font:700 15px Montserrat;letter-spacing:3px;color:#8A97A8}
+.line{display:grid;grid-template-columns:280px 1fr 290px;align-items:center;gap:20px;height:94px;border-bottom:1px dashed #E6DFD2}
+.line:last-child{border-bottom:none}
+.line .k{font:700 23px Montserrat}
+.line .k small{display:block;font:500 15px Inter;color:#8A97A8;margin-top:3px;letter-spacing:.2px}
+.line .bar{height:30px;border-radius:15px}
+.line .q{font:500 19px/1.3 Inter;color:#3A4D66;display:flex;align-items:center;gap:10px}
+.line .q:before{content:"→";color:var(--gold);font-weight:700}
+.line.tot .k{color:var(--navy)}
+.line.net{background:linear-gradient(90deg,rgba(78,159,124,.10),rgba(78,159,124,0));margin:0 -40px;padding:0 40px;border-radius:0 0 26px 26px}
+/* questions */
+.qs{position:absolute;left:64px;right:64px;top:1012px;display:flex;gap:16px}
+.qq{flex:1;background:var(--navy);border-radius:20px;padding:18px 20px;color:#fff;display:flex;align-items:center;gap:14px;height:86px}
+.qq i{flex:none;width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));display:flex;align-items:center;justify-content:center;font:800 22px Montserrat;font-style:normal;color:var(--navy)}
+.qq span{font:600 19px/1.25 Montserrat}
+.cta{position:absolute;left:64px;right:64px;top:1118px;height:76px;border-radius:38px;background:#fff;border:2px solid var(--gold);display:flex;align-items:center;justify-content:space-between;padding:0 10px 0 32px}
+.cta .l{font:600 22px Montserrat}
+.cta .btn{height:56px;padding:0 26px;border-radius:28px;background:var(--navy);color:#fff;font:700 19px Montserrat;display:flex;align-items:center;gap:8px}
+.cta .btn i{font-style:normal;color:var(--gold2)}
+.ftr{position:absolute;left:0;right:0;bottom:0;height:130px;background:var(--navy)}
+.ftr:before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold))}
+.svc{position:absolute;top:26px;left:0;right:0;display:flex;justify-content:center;gap:34px;font:600 19px Montserrat;color:#fff}
+.svc span,.contact span{display:flex;align-items:center;gap:9px}
+.contact{position:absolute;top:76px;left:0;right:0;display:flex;justify-content:center;gap:46px;font:500 22px Inter;color:var(--gold2)}
+</style></head><body>
+<div class="band"></div>
+<svg class="abs" style="left:0;top:0" width="1080" height="470"><circle cx="980" cy="90" r="200" fill="#E2C27F" opacity=".07"/><circle cx="900" cy="300" r="120" fill="#fff" opacity=".04"/>
+  <g transform="translate(860 52)" opacity=".9"><rect x="0" y="0" width="150" height="110" rx="16" fill="none" stroke="#E2C27F" stroke-width="4"/><path d="M22 84V60M50 84V44M78 84V52M106 84V28M128 84V36" stroke="#E2C27F" stroke-width="10" stroke-linecap="round"/></g></svg>
+<div class="plate"><img src="assets/logo.png"></div>
+<div class="eyebrow">Financial Reporting</div>
+<h1>What Does Your Profit &amp; Loss<br>Statement <em>Really</em> Tell You?</h1>
+
+<div class="stmt">
+  <div class="hd"><b>Profit &amp; Loss Statement</b><small>READ IT TOP TO BOTTOM</small></div>
+  <div class="line"><div class="k">Revenue<small>Everything you earned</small></div><div class="bar" style="width:100%;background:linear-gradient(90deg,#0E2A4D,#163A66)"></div><div class="q">How much did you sell?</div></div>
+  <div class="line"><div class="k">Cost of Goods Sold<small>Direct cost of what you sold</small></div><div class="bar" style="width:38%;background:var(--pink)"></div><div class="q">What did it cost to deliver?</div></div>
+  <div class="line tot"><div class="k">Gross Profit<small>Revenue minus direct costs</small></div><div class="bar" style="width:62%;background:var(--lav)"></div><div class="q">Is your pricing working?</div></div>
+  <div class="line"><div class="k">Operating Expenses<small>Rent, payroll, software, more</small></div><div class="bar" style="width:40%;background:#F0D49A"></div><div class="q">Where are costs creeping up?</div></div>
+  <div class="line tot net"><div class="k" style="color:#2F7D5C">Net Profit<small>The bottom line</small></div><div class="bar" style="width:22%;background:linear-gradient(90deg,#8FD3B3,#4E9F7C)"></div><div class="q"><b>What's actually left?</b></div></div>
+</div>
+
+<div class="qs">
+  <div class="qq"><i>✓</i><span>Review it monthly</span></div>
+  <div class="qq"><i>✓</i><span>Compare to last month</span></div>
+  <div class="qq"><i>✓</i><span>Spot trends early</span></div>
+</div>
+
+<div class="cta"><div class="l">Want clear monthly P&amp;L reports you can understand?</div><div class="btn">Let's Talk <i>→</i></div></div>
+
+<div class="ftr">
+  <div class="svc">
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h6"/></svg>Bookkeeping Services</span>
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>QuickBooks Support</span>
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Financial Reporting</span>
+  </div>
+  <div class="contact">
+    <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>www.accountingharbor.com</span>
+    <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 013 5a2 2 0 012-2z"/></svg>+1 646-814-3467</span>
+  </div>
+</div>
+</body></html>

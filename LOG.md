@@ -9,3 +9,4 @@
 | 5 | Cash Flow Problems Don't Happen Overnight (VIDEO, dark navy theme, falling/rising chart + timeline) | videos/day05-cash-flow-problems.mp4 | Instagram Reel, Facebook Reel, LinkedIn video | 2026-12-05 22:51 |
 | 6 | Are Your Customers Paying You on Time? (AR aging + 4 tips) | posts/day06-customers-paying-on-time.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-06 |
 | 7 | Never Miss a Vendor Payment Again (VIDEO, animated bill calendar) | videos/day07-never-miss-vendor-payment.mp4 | Instagram Reel, Facebook Reel, LinkedIn video | 2026-12-07 19:41 |
+| 8 | What Does Your Profit & Loss Statement Really Tell You? (P&L anatomy) | posts/day08-profit-and-loss-statement.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-09 |
