@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--navy:#0E2A4D;--navy2:#163A66;--gold:#C49A4A;--gold2:#E2C27F;--cream:#FBF7F0;--mint:#D8F0E4;--mintD:#3F9A73;--lav:#E6E0F5;--lavD:#7A68B8;--pink:#F8DDE3;--pinkD:#C9667F}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;font-family:Inter,sans-serif;color:var(--navy)}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--cream)}
+.hdr{position:absolute;left:64px;right:64px;top:50px;display:flex;align-items:center;justify-content:space-between}
+.hdr img{height:82px}
+.pg{font:700 20px Montserrat;letter-spacing:3px;color:#8A97A8}
+.plate{background:var(--cream);border-radius:20px;padding:14px 22px;display:inline-flex}
+.swipe{position:absolute;right:64px;bottom:150px;display:flex;align-items:center;gap:12px;font:700 22px Montserrat;letter-spacing:2px;color:var(--gold)}
+.swipe b{width:56px;height:56px;border-radius:50%;background:var(--gold);color:#fff;display:flex;align-items:center;justify-content:center;font-size:28px}
+.mini{position:absolute;left:0;right:0;bottom:0;height:96px;background:var(--navy);display:flex;align-items:center;justify-content:center;gap:40px;font:500 22px Inter;color:var(--gold2)}
+.mini:before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold))}
+.eyebrow{font:700 22px Montserrat;letter-spacing:5px;text-transform:uppercase}
+.h{font:800 82px/1.05 Montserrat;letter-spacing:-2px}
+.p{font:500 30px/1.45 Inter;color:#3A4D66}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.tile{background:#fff;border-radius:26px;padding:28px;box-shadow:0 18px 36px -20px rgba(14,42,77,.35);border:1px solid rgba(14,42,77,.07);height:210px}
+.tile .ic{width:72px;height:72px;border-radius:20px;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.tile h3{font:700 32px Montserrat}
+.tile p{font:400 22px/1.35 Inter;color:#4A5B72;margin-top:6px}
+.formula{display:flex;align-items:center;justify-content:center;gap:18px;font:800 34px Montserrat}
+.formula span{padding:16px 26px;border-radius:18px}
+</style></head><body>
+
+<!-- SLIDE 1: cover -->
+<div class="slide" id="sl1" style="background:radial-gradient(ellipse at 50% 35%,#1A4577 0%,#0E2A4D 60%,#0A2140 100%);color:#fff">
+  <div class="hdr"><div class="plate"><img src="assets/logo.png" style="height:76px"></div><div class="pg" style="color:#8FA3BD">1 / 5</div></div>
+  <div style="position:absolute;left:64px;right:64px;top:250px">
+    <div class="eyebrow" style="color:var(--gold2)">Balance Sheet Basics</div>
+    <div class="h" style="margin-top:22px;font-size:92px">Your Balance Sheet<br>Tells a <span style="color:var(--gold2)">Bigger Story</span></div>
+    <div class="p" style="color:#C9D3E0;margin-top:26px">How to read it, in 5 simple slides.</div>
+  </div>
+  <!-- scale illustration -->
+  <svg style="position:absolute;left:140px;top:720px" width="800" height="420" viewBox="0 0 800 420">
+    <rect x="390" y="60" width="20" height="300" rx="8" fill="#E2C27F"/>
+    <path d="M330 380h140l-20-30H350z" fill="#E2C27F"/>
+    <rect x="90" y="70" width="620" height="16" rx="8" fill="#E2C27F"/>
+    <circle cx="400" cy="70" r="26" fill="#0E2A4D" stroke="#E2C27F" stroke-width="8"/>
+    <path d="M150 86 L90 220 M150 86 L210 220 M650 86 L590 220 M650 86 L710 220" stroke="#E2C27F" stroke-width="5"/>
+    <path d="M70 220 h160 a80 50 0 0 1 -160 0z" fill="#8FD3B3"/>
+    <path d="M570 220 h160 a80 50 0 0 1 -160 0z" fill="#E7A6B6"/>
+    <rect x="40" y="130" width="220" height="62" rx="31" fill="#fff"/><text x="150" y="171" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="30" fill="#0E2A4D">ASSETS</text>
+    <rect x="510" y="112" width="280" height="98" rx="26" fill="#fff"/><text x="650" y="152" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="27" fill="#0E2A4D">LIABILITIES</text><text x="650" y="190" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="27" fill="#0E2A4D">+ EQUITY</text>
+  </svg>
+  <div class="swipe" style="bottom:130px"><span>SWIPE</span><b>→</b></div>
+  <div class="mini">www.accountingharbor.com</div>
+</div>
+
+<!-- SLIDE 2: Assets -->
+<div class="slide" id="sl2">
+  <div class="hdr"><img src="assets/logo.png"><div class="pg">2 / 5</div></div>
+  <div style="position:absolute;left:64px;right:64px;top:220px">
+    <div class="eyebrow" style="color:var(--mintD)">Part 1 · Assets</div>
+    <div class="h" style="margin-top:16px">What your business <span style="color:var(--mintD)">owns</span></div>
+    <div class="p" style="margin-top:18px">Everything with value that your business controls.</div>
+  </div>
+  <div class="tiles" style="position:absolute;left:64px;right:64px;top:560px">
+    <div class="tile"><div class="ic" style="background:var(--mint)"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Cash</h3><p>Bank and cash accounts</p></div>
+    <div class="tile"><div class="ic" style="background:var(--mint)"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></div><h3>Receivables</h3><p>Money customers owe you</p></div>
+    <div class="tile"><div class="ic" style="background:var(--mint)"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/></svg></div><h3>Inventory</h3><p>Products ready to sell</p></div>
+    <div class="tile"><div class="ic" style="background:var(--mint)"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3>Equipment</h3><p>Computers, vehicles, tools</p></div>
+  </div>
+  <div class="swipe"><span>NEXT: WHAT YOU OWE</span><b>→</b></div>
+  <div class="mini">www.accountingharbor.com</div>
+</div>
+
+<!-- SLIDE 3: Liabilities -->
+<div class="slide" id="sl3">
+  <div class="hdr"><img src="assets/logo.png"><div class="pg">3 / 5</div></div>
+  <div style="position:absolute;left:64px;right:64px;top:220px">
+    <div class="eyebrow" style="color:var(--pinkD)">Part 2 · Liabilities</div>
+    <div class="h" style="margin-top:16px">What your business <span style="color:var(--pinkD)">owes</span></div>
+    <div class="p" style="margin-top:18px">Debts and obligations you still need to pay.</div>
+  </div>
+  <div class="tiles" style="position:absolute;left:64px;right:64px;top:560px">
+    <div class="tile"><div class="ic" style="background:var(--pink)"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg></div><h3>Payables</h3><p>Unpaid vendor bills</p></div>
+    <div class="tile"><div class="ic" style="background:var(--pink)"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></div><h3>Credit Cards</h3><p>Balances not yet paid off</p></div>
+    <div class="tile"><div class="ic" style="background:var(--pink)"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><path d="M3 10l9-6 9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/></svg></div><h3>Loans</h3><p>Business loans and lines of credit</p></div>
+    <div class="tile"><div class="ic" style="background:var(--pink)"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></div><h3>Taxes Owed</h3><p>Sales tax and payroll taxes due</p></div>
+  </div>
+  <div class="swipe"><span>NEXT: WHAT'S YOURS</span><b>→</b></div>
+  <div class="mini">www.accountingharbor.com</div>
+</div>
+
+<!-- SLIDE 4: Equity -->
+<div class="slide" id="sl4">
+  <div class="hdr"><img src="assets/logo.png"><div class="pg">4 / 5</div></div>
+  <div style="position:absolute;left:64px;right:64px;top:220px">
+    <div class="eyebrow" style="color:var(--lavD)">Part 3 · Equity</div>
+    <div class="h" style="margin-top:16px">What's truly <span style="color:var(--lavD)">yours</span></div>
+    <div class="p" style="margin-top:18px">The owner's stake: what's left after liabilities.</div>
+  </div>
+  <div style="position:absolute;left:64px;right:64px;top:540px;display:flex;flex-direction:column;gap:18px">
+    <div class="tile" style="height:auto;display:flex;align-items:center;gap:24px;padding:26px 30px"><div class="ic" style="margin:0;background:var(--lav);flex:none"><b style="font:800 34px Montserrat">+</b></div><div><h3>Owner investment</h3><p>Money you've put into the business</p></div></div>
+    <div class="tile" style="height:auto;display:flex;align-items:center;gap:24px;padding:26px 30px"><div class="ic" style="margin:0;background:var(--lav);flex:none"><b style="font:800 34px Montserrat">+</b></div><div><h3>Retained earnings</h3><p>Profits kept in the business over time</p></div></div>
+    <div class="tile" style="height:auto;display:flex;align-items:center;gap:24px;padding:26px 30px"><div class="ic" style="margin:0;background:var(--pink);flex:none"><b style="font:800 34px Montserrat">−</b></div><div><h3>Owner draws</h3><p>Money you've taken out</p></div></div>
+  </div>
+  <div style="position:absolute;left:64px;right:64px;top:1020px;background:var(--navy);border-radius:26px;padding:28px 20px">
+    <div style="text-align:center;font:700 18px Montserrat;letter-spacing:4px;color:var(--gold2);margin-bottom:14px">THE BALANCE SHEET RULE</div>
+    <div class="formula" style="color:#fff"><span style="background:#3F9A73">Assets</span>=<span style="background:#C9667F">Liabilities</span>+<span style="background:#7A68B8">Equity</span></div>
+  </div>
+  <div class="mini">www.accountingharbor.com</div>
+</div>
+
+<!-- SLIDE 5: questions + CTA -->
+<div class="slide" id="sl5">
+  <div class="hdr"><img src="assets/logo.png"><div class="pg">5 / 5</div></div>
+  <div style="position:absolute;left:64px;right:64px;top:210px">
+    <div class="eyebrow" style="color:var(--gold)">The Bigger Story</div>
+    <div class="h" style="margin-top:16px;font-size:72px">3 questions your balance sheet <span style="color:var(--gold)">answers</span></div>
+  </div>
+  <div style="position:absolute;left:64px;right:64px;top:470px;display:flex;flex-direction:column;gap:18px">
+    <div class="tile" style="height:auto;display:flex;align-items:center;gap:24px;padding:24px 30px"><div style="flex:none;width:64px;height:64px;border-radius:18px;background:linear-gradient(135deg,var(--gold2),var(--gold));display:flex;align-items:center;justify-content:center;font:800 30px Montserrat">1</div><div><h3 style="font-size:30px">Can you cover what's due soon?</h3><p>Compare cash and receivables to upcoming bills.</p></div></div>
+    <div class="tile" style="height:auto;display:flex;align-items:center;gap:24px;padding:24px 30px"><div style="flex:none;width:64px;height:64px;border-radius:18px;background:linear-gradient(135deg,var(--gold2),var(--gold));display:flex;align-items:center;justify-content:center;font:800 30px Montserrat">2</div><div><h3 style="font-size:30px">Is your debt growing?</h3><p>Track liabilities month over month.</p></div></div>
+    <div class="tile" style="height:auto;display:flex;align-items:center;gap:24px;padding:24px 30px"><div style="flex:none;width:64px;height:64px;border-radius:18px;background:linear-gradient(135deg,var(--gold2),var(--gold));display:flex;align-items:center;justify-content:center;font:800 30px Montserrat">3</div><div><h3 style="font-size:30px">Is your business worth more?</h3><p>Watch whether equity grows over time.</p></div></div>
+  </div>
+  <div style="position:absolute;left:64px;right:64px;top:1000px;height:200px;border-radius:30px;background:linear-gradient(150deg,var(--navy),var(--navy2));display:flex;align-items:center;justify-content:space-between;padding:0 40px">
+    <div><div style="font:700 32px Montserrat;color:#fff">Want an accurate balance sheet?</div><div style="font:500 22px Inter;color:var(--gold2);margin-top:8px">Reconciliations &amp; monthly financial reports</div><div style="font:600 24px Inter;color:#fff;margin-top:14px">+1 646-814-3467</div></div>
+    <div style="padding:18px 30px;border-radius:40px;background:linear-gradient(135deg,var(--gold2),var(--gold));font:800 26px Montserrat;white-space:nowrap">Let's Talk →</div>
+  </div>
+  <div class="mini">www.accountingharbor.com</div>
+</div>
+</body></html>
