@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--navy:#0E2A4D;--navy2:#163A66;--gold:#C49A4A;--gold2:#E2C27F;--cream:#FBF7F0;--mint:#D8F0E4;--mintD:#3F9A73;--lav:#E6E0F5;--lavD:#7A68B8;--pink:#F8DDE3;--pinkD:#C9667F;--sand:#FBE9C9}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:linear-gradient(180deg,#FBF7F0 0%,#F7EBD7 100%);font-family:Inter,sans-serif;color:var(--navy);position:relative}
+.abs{position:absolute}
+#logo{left:50%;top:150px;height:118px;transform:translateX(-50%)}
+.scene{position:absolute;inset:0;opacity:0;transform:translateY(60px)}
+.eyebrow{font:600 28px Montserrat;letter-spacing:6px;color:var(--gold);text-transform:uppercase;text-align:center;width:100%}
+.big{font:800 108px/1.04 Montserrat;letter-spacing:-2.5px;text-align:center;width:100%}
+.big em,.mid em{font-style:normal;color:var(--pinkD)}
+.mid{font:800 72px/1.1 Montserrat;letter-spacing:-1.5px;text-align:center;width:100%}
+.body{font:500 36px/1.4 Inter;color:#3A4D66;text-align:center;width:100%}
+/* credit card */
+.cc{position:absolute;width:760px;height:470px;border-radius:40px;background:linear-gradient(135deg,#0E2A4D 0%,#1D4A80 55%,#0E2A4D 100%);box-shadow:0 60px 100px -40px rgba(14,42,77,.7),inset 0 0 0 2px rgba(226,194,127,.35);overflow:hidden;color:#fff}
+.cc .shine{position:absolute;top:-50%;width:240px;height:200%;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.18),rgba(255,255,255,0));transform:rotate(20deg)}
+.cc .chip{position:absolute;left:60px;top:150px;width:110px;height:84px;border-radius:16px;background:linear-gradient(135deg,#F1D79A,#C49A4A);}
+.cc .chip:after{content:"";position:absolute;inset:18px 26px;border:3px solid rgba(14,42,77,.3);border-radius:8px}
+.cc .bn{position:absolute;left:60px;top:56px;font:700 30px Montserrat;letter-spacing:4px;color:#E2C27F}
+.cc .num{position:absolute;left:60px;top:280px;font:600 44px 'Inter';letter-spacing:6px;color:#fff}
+.cc .lbl{position:absolute;left:60px;bottom:48px;font:600 24px Montserrat;letter-spacing:4px;color:#C9D3E0}
+.cc .circ{position:absolute;right:60px;bottom:44px;display:flex}
+.cc .circ i{width:74px;height:74px;border-radius:50%;display:block}
+/* statement */
+.stmt{position:absolute;left:90px;right:90px;top:560px;height:884px;border-radius:40px;background:#fff;box-shadow:0 50px 90px -40px rgba(14,42,77,.45);overflow:hidden}
+.stmt .hd{height:120px;background:linear-gradient(135deg,#0E2A4D,#163A66);display:flex;align-items:center;justify-content:space-between;padding:0 44px;position:relative}
+.stmt .hd:after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:linear-gradient(90deg,#C49A4A,#E2C27F,#C49A4A)}
+.stmt .hd b{font:600 40px Lora;color:#fff}
+.stmt .hd small{font:700 22px Montserrat;letter-spacing:3px;color:#E2C27F}
+.row{height:152px;border-bottom:2px solid #F1ECE3;display:flex;align-items:center;gap:26px;padding:0 40px;position:relative}
+.row .ic{flex:none;width:80px;height:80px;border-radius:22px;background:#F4F1EB;display:flex;align-items:center;justify-content:center}
+.row .t{flex:1}
+.row .t h4{font:700 34px/1.15 Montserrat}
+.row .t p{font:500 24px Inter;color:#6B7A8F;margin-top:4px}
+.row .flag{flex:none;padding:12px 20px;border-radius:30px;background:#F8DDE3;color:#A9455F;font:800 22px Montserrat;letter-spacing:1px;opacity:0}
+.row .hl{position:absolute;inset:0;background:rgba(248,221,227,.45);opacity:0}
+#lens{position:absolute;width:220px;height:220px;pointer-events:none}
+/* why tiles */
+.why{position:absolute;left:100px;right:100px;height:200px;border-radius:34px;background:#fff;display:flex;align-items:center;gap:34px;padding:0 44px;box-shadow:0 26px 50px -24px rgba(14,42,77,.4);border:2px solid rgba(196,154,74,.4)}
+.why b{flex:none;width:112px;height:112px;border-radius:32px;display:flex;align-items:center;justify-content:center}
+.why h3{font:800 42px/1.15 Montserrat}
+.why p{font:500 28px Inter;color:#4A5B72;margin-top:6px}
+</style></head><body>
+<svg class="abs" style="left:0;top:0" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <path d="M0 0 H1080 V60 C800 110 300 20 0 70Z" fill="#0E2A4D"/>
+  <path d="M0 86 C300 36 800 126 1080 76" fill="none" stroke="#C49A4A" stroke-width="4"/>
+  <circle cx="1000" cy="620" r="240" fill="#C49A4A" opacity=".07"/>
+  <circle cx="70" cy="1500" r="260" fill="#C9667F" opacity=".05"/>
+</svg>
+<img id="logo" class="abs" src="assets/logo.png">
+
+<!-- S1 hook -->
+<div class="scene" id="s1">
+  <div class="eyebrow abs" id="a0" style="top:420px">Credit Card Reconciliation</div>
+  <div class="cc" id="card" style="left:160px;top:520px">
+    <div class="shine" id="shine"></div>
+    <div class="bn">BUSINESS</div><div class="chip"></div>
+    <div class="num">••••  ••••  ••••  ••••</div>
+    <div class="lbl">MONTHLY STATEMENT</div>
+    <div class="circ"><i style="background:#C49A4A;opacity:.9"></i><i style="background:#E2C27F;opacity:.8;margin-left:-28px"></i></div>
+  </div>
+  <div class="big abs" id="a1" style="top:1110px">Small errors.</div>
+  <div class="big abs" id="a2" style="top:1225px"><em>Big problems.</em></div>
+  <div class="body abs" id="a3" style="top:1400px">Here's what a monthly check catches 👇</div>
+</div>
+
+<!-- S2 statement scan -->
+<div class="scene" id="s2">
+  <div class="mid abs" id="b0" style="top:410px;font-size:62px">What reconciliation <em>catches</em></div>
+  <div class="stmt" id="st">
+    <div class="hd"><b>Card Statement</b><small>REVIEW</small></div>
+    <div class="row" id="r1"><div class="hl"></div><div class="ic"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div><div class="t"><h4>Personal purchases</h4><p>Mixed in with business spending</p></div><div class="flag">MIXED</div></div>
+    <div class="row" id="r2"><div class="hl"></div><div class="ic"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M4 16V6a2 2 0 012-2h10"/></svg></div><div class="t"><h4>Duplicate charges</h4><p>Billed twice for one purchase</p></div><div class="flag">DUPLICATE</div></div>
+    <div class="row" id="r3"><div class="hl"></div><div class="ic"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><path d="M21 12a9 9 0 11-3-6.7"/><path d="M21 4v5h-5"/></svg></div><div class="t"><h4>Forgotten subscriptions</h4><p>Auto-renewing every month</p></div><div class="flag">RENEWED</div></div>
+    <div class="row" id="r4"><div class="hl"></div><div class="ic"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h.01"/></svg></div><div class="t"><h4>Charges you don't recognize</h4><p>Possible errors or fraud</p></div><div class="flag">UNKNOWN</div></div>
+    <div class="row" id="r5" style="border-bottom:none"><div class="hl"></div><div class="ic"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h4"/></svg></div><div class="t"><h4>Missing receipts</h4><p>Expenses with no backup</p></div><div class="flag">NO RECEIPT</div></div>
+  </div>
+  <svg id="lens" viewBox="0 0 220 220"><circle cx="90" cy="90" r="70" fill="rgba(226,194,127,.12)" stroke="#C49A4A" stroke-width="14"/><path d="M142 142l60 60" stroke="#0E2A4D" stroke-width="26" stroke-linecap="round"/></svg>
+</div>
+
+<!-- S3 why it matters -->
+<div class="scene" id="s3">
+  <div class="mid abs" id="c0" style="top:430px">Why it matters</div>
+  <div class="why" id="w1" style="top:620px"><b style="background:#D8F0E4"><svg width="58" height="58" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></b><div><h3>Accurate profit</h3><p>Expenses recorded correctly</p></div></div>
+  <div class="why" id="w2" style="top:860px"><b style="background:#E6E0F5"><svg width="58" height="58" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="M8 2v4M16 2v4M4 10h16"/></svg></b><div><h3>Cleaner tax records</h3><p>Business and personal kept separate</p></div></div>
+  <div class="why" id="w3" style="top:1100px"><b style="background:#F8DDE3"><svg width="58" height="58" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></b><div><h3>Dispute errors in time</h3><p>Card issuers set deadlines for disputes</p></div></div>
+</div>
+
+<!-- S4 CTA -->
+<div class="scene" id="s4">
+  <div class="cc" id="card2" style="left:200px;top:400px;width:680px;height:420px;transform:rotate(-6deg)">
+    <div class="bn">BUSINESS</div><div class="chip"></div><div class="num" style="font-size:38px">••••  ••••  ••••  ••••</div>
+    <div class="lbl">RECONCILED</div>
+  </div>
+  <svg class="abs" id="seal" style="left:700px;top:700px" width="230" height="230" viewBox="0 0 230 230"><circle cx="115" cy="115" r="100" fill="#3F9A73" stroke="#FBF7F0" stroke-width="12"/><path id="sealchk" d="M70 118l32 32 60-64" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="160" stroke-dashoffset="160"/></svg>
+  <div class="big abs" id="e1" style="top:960px;font-size:84px">Every charge,</div>
+  <div class="big abs" id="e2" style="top:1055px;font-size:84px">accounted <span style="color:#C49A4A">for.</span></div>
+  <div class="abs" id="e3" style="left:110px;right:110px;top:1210px;height:270px;border-radius:36px;background:linear-gradient(150deg,#0E2A4D,#163A66);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;box-shadow:0 40px 70px -30px rgba(14,42,77,.55)">
+    <div style="font:600 24px Montserrat;letter-spacing:3px;color:#E2C27F">CREDIT CARD RECONCILIATION</div>
+    <div style="font:700 44px Inter;color:#fff">www.accountingharbor.com</div>
+    <div style="display:flex;align-items:center;gap:26px;margin-top:6px"><span style="font:500 36px Inter;color:#E2C27F">+1 646-814-3467</span><span id="btn" style="display:inline-block;padding:14px 34px;border-radius:40px;background:linear-gradient(135deg,#E2C27F,#C49A4A);font:800 30px Montserrat;color:#0E2A4D">Let's Talk →</span></div>
+  </div>
+</div>
+
+<script>
+const C=x=>Math.max(0,Math.min(1,x)), eo=x=>1-Math.pow(1-C(x),3), eio=x=>{x=C(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const eb=x=>{x=C(x);const c1=1.5,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const a=(t,s,d)=>eo((t-s)/d), $=id=>document.getElementById(id);
+const S=[["s1",0,4.4],["s2",4.4,13.6],["s3",13.6,18.8],["s4",18.8,24.5]];
+function up(el,p,d=60){el.style.opacity=p;el.style.transform=`translateY(${(1-p)*d}px)`}
+function setTime(t){
+  for(const [id,s,e] of S){const fi=id==="s1"?1:a(t,s,0.35),fo=id==="s4"?1:1-a(t,e-0.3,0.3);$(id).style.opacity=(t>=s-0.01&&t<e)?Math.min(fi,fo):0}
+  $("logo").style.opacity=a(t,0,0.6);
+  let l=t;
+  up($("a0"),a(l,0.1,0.5));
+  const cp=a(l,0.2,0.9);$("card").style.opacity=C(l/0.3);
+  $("card").style.transform=`perspective(1600px) translateX(${(1-cp)*-500}px) rotateY(${(1-cp)*-40 + Math.sin(l*1.3)*4}deg) rotateZ(${-4+Math.sin(l*1.1)*1.5}deg)`;
+  $("shine").style.left=(-300+((l-0.9)/1.4)*1300)+"px";
+  up($("a1"),a(l,1.2,0.5),80);
+  const p2=eb((l-1.6)/0.5);$("a2").style.opacity=C((l-1.6)/0.2);$("a2").style.transform=`scale(${0.7+0.3*p2})`;
+  up($("a3"),a(l,2.4,0.5));
+  // S2 scanning
+  l=t-4.4;
+  up($("b0"),a(l,0.1,0.45));up($("st"),a(l,0.25,0.5),80);
+  const rows=["r1","r2","r3","r4","r5"]; const R0=0.9, D=1.55;
+  rows.forEach((id,i)=>{const el=$(id);const p=a(l,0.45+i*0.08,0.35);el.style.opacity=p;
+    const s=R0+i*D; const hit=C((l-s-0.35)/0.25);
+    el.querySelector('.hl').style.opacity=hit*0.9; const f=el.querySelector('.flag'); f.style.opacity=hit; f.style.transform=`scale(${0.6+0.4*eb((l-s-0.35)/0.35)})`;});
+  // lens moves row to row (row centers: stmt top 560+120 + i*152 + 76, +60 scene offset applied by parent)
+  const idx=Math.max(0,Math.min(4,(l-R0)/D)); const fi=Math.floor(idx), fr=eio((idx-fi)/0.35);
+  const y=(i)=>560+120+i*152+76-100; const ly=fi>=4?y(4):y(fi)+(y(fi+1)-y(fi))*Math.min(1,fr);
+  $("lens").style.left=(70+Math.sin(l*2)*12)+"px"; $("lens").style.top=ly+"px"; $("lens").style.opacity=C((l-0.7)/0.3);
+  // S3
+  l=t-13.6;
+  up($("c0"),a(l,0.1,0.45));
+  ["w1","w2","w3"].forEach((id,i)=>{const p=a(l,0.6+i*0.9,0.5);const el=$(id);el.style.opacity=p;el.style.transform=`translateX(${(1-p)*-100}px)`;el.querySelector('b').style.transform=`scale(${eb((l-0.7-i*0.9)/0.45)})`});
+  // S4
+  l=t-18.8;
+  const kp=a(l,0.0,0.7);$("card2").style.opacity=kp;$("card2").style.transform=`rotate(${-6+(1-kp)*-10}deg) translateY(${(1-kp)*80}px)`;
+  const sp=eb((l-0.6)/0.45);$("seal").style.opacity=C((l-0.6)/0.15);$("seal").style.transform=`scale(${sp})`;
+  $("sealchk").style.strokeDashoffset=160*(1-a(l,0.9,0.5));
+  up($("e1"),a(l,1.1,0.5),70);up($("e2"),a(l,1.3,0.5),70);up($("e3"),a(l,1.7,0.6),80);
+  $("btn").style.transform=`scale(${l>2.6?1+0.05*Math.sin((l-2.6)*5):1})`;
+}
+setTime(0);
+</script>
+</body></html>
