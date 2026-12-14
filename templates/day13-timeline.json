@@ -1,0 +1,77 @@
+{
+ "lines": [
+  {
+   "scene": "s1",
+   "text": "Are you paying the same bill twice?",
+   "start": 0.5,
+   "end": 2.313
+  },
+  {
+   "scene": "s1",
+   "text": "It happens to small businesses more often than you'd think.",
+   "start": 2.593,
+   "end": 5.772
+  },
+  {
+   "scene": "s2",
+   "text": "Duplicate payments usually slip through in three ways.",
+   "start": 6.322,
+   "end": 9.351
+  },
+  {
+   "scene": "s2",
+   "text": "An invoice arrives by email, and again by mail.",
+   "start": 9.631,
+   "end": 12.639
+  },
+  {
+   "scene": "s2",
+   "text": "A vendor reminder looks like a brand new bill.",
+   "start": 12.919,
+   "end": 15.437
+  },
+  {
+   "scene": "s2",
+   "text": "Or a bill is paid by card, then paid again by check.",
+   "start": 15.717,
+   "end": 19.023
+  },
+  {
+   "scene": "s3",
+   "text": "The fix is a simple accounts payable routine.",
+   "start": 19.573,
+   "end": 22.347
+  },
+  {
+   "scene": "s3",
+   "text": "Match every bill to a receipt or purchase order.",
+   "start": 22.627,
+   "end": 25.144
+  },
+  {
+   "scene": "s3",
+   "text": "Check invoice numbers before you pay.",
+   "start": 25.424,
+   "end": 27.451
+  },
+  {
+   "scene": "s3",
+   "text": "And reconcile your accounts every month.",
+   "start": 27.731,
+   "end": 29.907
+  },
+  {
+   "scene": "s4",
+   "text": "At Accounting Harbor, we manage accounts payable for U.S. small businesses.",
+   "start": 30.457,
+   "end": 34.937
+  },
+  {
+   "scene": "s4",
+   "text": "Visit accounting harbor dot com, and let's talk.",
+   "start": 35.217,
+   "end": 38.033
+  }
+ ],
+ "total": 39.813
+}

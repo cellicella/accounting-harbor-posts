@@ -14,3 +14,4 @@
 | 10 | Cash Flow Statement: Follow the Money (VIDEO; topic chosen from Buffer analytics: 3-reports + video formats performed best) | videos/day10-cash-flow-statement.mp4 | Instagram Reel, Facebook Reel, LinkedIn video | 2026-12-11 |
 | 11 | Unreconciled Transactions Can Hide Financial Errors (spot-the-difference bank vs books) | posts/day11-unreconciled-transactions.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-12 |
 | 12 | Credit Card Reconciliation: Small Errors, Big Problems (VIDEO, card + magnifier scan) | videos/day12-credit-card-reconciliation.mp4 | Instagram Reel, Facebook Reel, LinkedIn video | 2026-12-13 |
+| 13 | Are You Paying the Same Bill Twice? (VIDEO with AI voice-over + captions, Kokoro af_heart) | videos/day13-paying-same-bill-twice.mp4 | Instagram Reel, Facebook Reel, LinkedIn video | 2026-12-14 |
