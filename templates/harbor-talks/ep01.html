@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<script src="characters.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#0E2A4D;font-family:Inter,sans-serif;position:relative}
+.abs{position:absolute}
+.shot{position:absolute;inset:0;opacity:0;overflow:hidden}
+.bg{position:absolute;inset:0}
+.char{position:absolute}
+#badge{left:40px;top:60px;display:flex;align-items:center;gap:12px;padding:12px 22px;border-radius:30px;background:rgba(14,42,77,.88);color:#fff;font:700 22px Montserrat;letter-spacing:3px;z-index:20}
+#badge i{width:12px;height:12px;border-radius:50%;background:#E2C27F;display:block}
+#hook{left:50%;top:150px;transform-origin:50% 0;z-index:20;margin-left:-400px;width:800px;text-align:center;font:800 68px/1.08 Montserrat;color:#0E2A4D;background:rgba(255,255,255,.94);padding:26px 30px;border-radius:34px;box-shadow:0 20px 40px -16px rgba(14,42,77,.45)}
+#hook em{font-style:normal;color:#C9667F}
+#wm{right:40px;top:58px;height:56px;padding:6px 14px;border-radius:14px;background:rgba(251,247,240,.92);z-index:20}
+#sub{left:60px;right:60px;top:1420px;z-index:30;display:flex;flex-direction:column;align-items:center;gap:10px}
+#sub .who{font:800 22px Montserrat;letter-spacing:4px;padding:8px 18px;border-radius:20px}
+#sub .txt{background:rgba(255,255,255,.96);color:#0E2A4D;font:600 40px/1.3 Inter;padding:20px 32px;border-radius:24px;text-align:center;box-shadow:0 16px 36px -12px rgba(0,0,0,.45)}
+.chip{position:absolute;display:flex;align-items:center;gap:14px;padding:18px 28px;border-radius:40px;background:#fff;font:700 34px Montserrat;color:#0E2A4D;box-shadow:0 16px 30px -12px rgba(14,42,77,.45);z-index:25}
+.chip b{width:48px;height:48px;border-radius:50%;background:#3F9A73;display:flex;align-items:center;justify-content:center}
+</style></head><body>
+
+<!-- Backgrounds (SVG scenes) -->
+<div class="shot" id="shotMaya">
+  <svg class="bg" viewBox="0 0 1080 1920"><defs><filter id="blurA"><feGaussianBlur stdDeviation="7"/></filter>
+    <linearGradient id="wallA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4E9D8"/><stop offset="1" stop-color="#E9D7BE"/></linearGradient>
+    <radialGradient id="lightA" cx="20%" cy="25%" r="70%"><stop offset="0" stop-color="#FFF6E3" stop-opacity=".9"/><stop offset="1" stop-color="#FFF6E3" stop-opacity="0"/></radialGradient></defs>
+    <rect width="1080" height="1920" fill="url(#wallA)"/>
+    <g filter="url(#blurA)">
+      <rect x="60" y="260" width="330" height="560" rx="14" fill="#CFE3EE"/><rect x="60" y="260" width="330" height="560" rx="14" fill="none" stroke="#FFFFFF" stroke-width="18"/><path d="M225 260V820M60 540H390" stroke="#fff" stroke-width="12"/>
+      <rect x="640" y="330" width="380" height="16" fill="#B9905F"/><rect x="640" y="560" width="380" height="16" fill="#B9905F"/><rect x="640" y="790" width="380" height="16" fill="#B9905F"/>
+      <rect x="660" y="240" width="90" height="90" rx="8" fill="#E2C27F"/><rect x="765" y="270" width="70" height="60" rx="8" fill="#F8DDE3"/><rect x="850" y="230" width="110" height="100" rx="8" fill="#2F6DB5" opacity=".7"/>
+      <rect x="680" y="470" width="120" height="90" rx="8" fill="#D8F0E4"/><rect x="815" y="450" width="80" height="110" rx="8" fill="#E2C27F" opacity=".8"/><rect x="910" y="490" width="90" height="70" rx="8" fill="#F8DDE3"/>
+      <rect x="670" y="700" width="100" height="90" rx="8" fill="#B9AADF"/><rect x="785" y="690" width="140" height="100" rx="8" fill="#E9C9A6"/>
+      <ellipse cx="160" cy="1000" rx="110" ry="40" fill="#C9A27A"/><path d="M160 990 C 90 900 120 800 160 760 C 200 800 230 900 160 990Z" fill="#6FA884"/><path d="M160 990 C 60 950 70 860 90 830 C 140 880 160 940 160 990Z" fill="#5E9874"/>
+    </g>
+    <rect width="1080" height="1920" fill="url(#lightA)"/>
+  </svg>
+  <svg class="char" id="cMaya" viewBox="0 0 600 800" style="left:0;top:330px;width:1080px;height:1440px"></svg>
+</div>
+
+<div class="shot" id="shotNora">
+  <svg class="bg" viewBox="0 0 1080 1920"><defs><filter id="blurB"><feGaussianBlur stdDeviation="7"/></filter>
+    <linearGradient id="wallB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7ECF3"/><stop offset="1" stop-color="#D3DCE8"/></linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFD5EC"/><stop offset="1" stop-color="#F3E6CF"/></linearGradient></defs>
+    <rect width="1080" height="1920" fill="url(#wallB)"/>
+    <g filter="url(#blurB)">
+      <rect x="560" y="200" width="460" height="760" rx="10" fill="url(#sky)"/>
+      <g fill="#9FB3CB"><rect x="590" y="560" width="70" height="400"/><rect x="670" y="470" width="90" height="490"/><rect x="775" y="600" width="60" height="360"/><rect x="845" y="420" width="100" height="540"/><rect x="955" y="520" width="60" height="440"/></g>
+      <path d="M560 200H1020V960H560Z M790 200V960" fill="none" stroke="#0E2A4D" stroke-width="16"/>
+      <rect x="40" y="300" width="300" height="18" fill="#0E2A4D"/><rect x="40" y="560" width="300" height="18" fill="#0E2A4D"/>
+      <g><rect x="60" y="200" width="34" height="100" fill="#C49A4A"/><rect x="100" y="210" width="30" height="90" fill="#163A66"/><rect x="136" y="190" width="40" height="110" fill="#E2C27F"/><rect x="182" y="215" width="30" height="85" fill="#2F6DB5"/>
+         <rect x="60" y="460" width="40" height="100" fill="#163A66"/><rect x="106" y="470" width="36" height="90" fill="#C49A4A"/><rect x="150" y="450" width="32" height="110" fill="#2F6DB5"/></g>
+      <ellipse cx="260" cy="980" rx="90" ry="34" fill="#0E2A4D" opacity=".6"/><path d="M260 970 C 200 880 230 780 262 740 C 300 790 320 880 260 970Z" fill="#4E8A6A"/>
+    </g>
+    <rect width="1080" height="1920" fill="#0E2A4D" opacity=".04"/>
+  </svg>
+  <svg class="char" id="cNora" viewBox="0 0 600 800" style="left:0;top:330px;width:1080px;height:1440px"></svg>
+</div>
+
+<div class="shot" id="shotInsert">
+  <svg class="bg" viewBox="0 0 1080 1920"><defs><radialGradient id="gI" cx="50%" cy="35%" r="75%"><stop offset="0" stop-color="#1A4577"/><stop offset="1" stop-color="#0A2140"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#gI)"/></svg>
+  <div class="abs" id="ins" style="left:110px;right:110px;top:330px;height:780px;border-radius:40px;background:#fff;box-shadow:0 50px 90px -30px rgba(0,0,0,.6);padding:50px 50px">
+    <div style="display:flex;align-items:center;gap:18px"><div style="width:76px;height:76px;border-radius:22px;background:#0E2A4D;display:flex;align-items:center;justify-content:center"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2"><path d="M3 10l9-6 9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/></svg></div>
+      <div><div style="font:700 22px Montserrat;letter-spacing:3px;color:#8A97A8">WHAT YOUR BANK BALANCE</div><div style="font:800 44px Montserrat;color:#0E2A4D">doesn't show</div></div></div>
+    <div id="hid" style="margin-top:56px;display:flex;flex-direction:column;gap:30px">
+      <div class="hrow" style="display:flex;align-items:center;gap:22px;padding:34px 32px;border-radius:26px;background:#F8DDE3"><span style="font:800 36px Montserrat;color:#A9455F">✕</span><span style="font:700 40px Montserrat;color:#0E2A4D">Unpaid invoices</span></div>
+      <div class="hrow" style="display:flex;align-items:center;gap:22px;padding:34px 32px;border-radius:26px;background:#FBE9C9"><span style="font:800 36px Montserrat;color:#8C6420">✕</span><span style="font:700 40px Montserrat;color:#0E2A4D">Upcoming bills</span></div>
+      <div class="hrow" style="display:flex;align-items:center;gap:22px;padding:34px 32px;border-radius:26px;background:#E6E0F5"><span style="font:800 36px Montserrat;color:#6A58A8">✕</span><span style="font:700 40px Montserrat;color:#0E2A4D">Money already spoken for</span></div>
+    </div>
+  </div>
+  <div class="abs" id="pip" style="left:700px;top:1070px;width:300px;height:300px;border-radius:50%;overflow:hidden;border:8px solid #E2C27F;background:#D3DCE8;box-shadow:0 20px 40px rgba(0,0,0,.4)">
+    <svg id="cNoraPip" viewBox="120 150 360 360" style="width:100%;height:100%"></svg>
+  </div>
+</div>
+
+<div class="shot" id="shotCafe">
+  <svg class="bg" viewBox="0 0 1080 1920"><defs><filter id="blurC"><feGaussianBlur stdDeviation="8"/></filter>
+    <linearGradient id="wallC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EFE3D2"/><stop offset="1" stop-color="#E2CFB6"/></linearGradient></defs>
+    <rect width="1080" height="1920" fill="url(#wallC)"/>
+    <g filter="url(#blurC)">
+      <rect x="0" y="560" width="1080" height="18" fill="#B9905F"/>
+      <g><path d="M200 0V200" stroke="#3A2A20" stroke-width="4"/><path d="M150 200h100l-20 50h-60z" fill="#0E2A4D"/><circle cx="200" cy="260" r="26" fill="#FFE6A8"/>
+         <path d="M880 0V240" stroke="#3A2A20" stroke-width="4"/><path d="M830 240h100l-20 50h-60z" fill="#0E2A4D"/><circle cx="880" cy="300" r="26" fill="#FFE6A8"/></g>
+      <rect x="420" y="250" width="240" height="300" rx="10" fill="#fff" opacity=".7"/><rect x="450" y="290" width="180" height="14" rx="7" fill="#C49A4A"/><rect x="450" y="330" width="140" height="10" rx="5" fill="#B9C4D2"/><rect x="450" y="360" width="160" height="10" rx="5" fill="#B9C4D2"/>
+      <ellipse cx="80" cy="900" rx="80" ry="200" fill="#6FA884" opacity=".7"/><ellipse cx="1010" cy="900" rx="80" ry="220" fill="#6FA884" opacity=".7"/>
+    </g>
+  </svg>
+  <svg class="char" id="cMaya2" viewBox="0 0 600 800" style="left:-60px;top:640px;width:660px;height:880px"></svg>
+  <svg class="char" id="cNora2" viewBox="0 0 600 800" style="left:480px;top:640px;width:660px;height:880px"></svg>
+  <svg class="abs" viewBox="0 0 1080 600" style="left:0;top:1320px;width:1080px;height:600px">
+    <defs><linearGradient id="tbl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9A27A"/><stop offset="1" stop-color="#A57E58"/></linearGradient></defs>
+    <rect x="0" y="40" width="1080" height="560" fill="url(#tbl)"/><rect x="0" y="40" width="1080" height="14" fill="#D9B892"/>
+    <g transform="translate(230,-10)"><path d="M0 0h90l-10 70h-70z" fill="#fff"/><path d="M90 16 q30 4 22 30 q-6 16 -26 14" fill="none" stroke="#fff" stroke-width="10"/><ellipse cx="45" cy="0" rx="45" ry="10" fill="#7A4E2E"/></g>
+    <g transform="translate(760,-10)"><path d="M0 0h90l-10 70h-70z" fill="#E2C27F"/><path d="M0 16 q-30 4 -22 30 q6 16 26 14" fill="none" stroke="#E2C27F" stroke-width="10"/><ellipse cx="45" cy="0" rx="45" ry="10" fill="#7A4E2E"/></g>
+    <g transform="translate(420,-60)"><rect x="0" y="0" width="240" height="120" rx="10" fill="#2A3442"/><rect x="10" y="10" width="220" height="100" rx="6" fill="#DCE8F5"/><rect x="-30" y="118" width="300" height="16" rx="8" fill="#AEB7C3"/>
+      <rect x="30" y="40" width="30" height="55" fill="#3F9A73"/><rect x="70" y="60" width="30" height="35" fill="#C9667F"/><rect x="110" y="30" width="30" height="65" fill="#C49A4A"/><rect x="150" y="50" width="30" height="45" fill="#2F6DB5"/></g>
+  </svg>
+  <div class="chip" id="chip1" style="left:140px;top:380px"><b><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></b>Clean books</div>
+  <div class="chip" id="chip2" style="left:300px;top:490px"><b><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></b>Monthly cash flow report</div>
+</div>
+
+<div class="shot" id="shotEnd">
+  <svg class="bg" viewBox="0 0 1080 1920"><defs><radialGradient id="gE" cx="50%" cy="30%" r="80%"><stop offset="0" stop-color="#1A4577"/><stop offset="1" stop-color="#0A2140"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#gE)"/>
+    <path d="M0 1460 C 300 1400 760 1500 1080 1440" fill="none" stroke="#C49A4A" stroke-width="4" opacity=".8"/></svg>
+  <div class="abs" id="endPlate" style="left:50%;top:330px;width:640px;height:200px;margin-left:-320px;border-radius:36px;background:#FBF7F0;display:flex;align-items:center;justify-content:center;box-shadow:0 30px 60px rgba(0,0,0,.35)"><img src="../assets/logo.png" style="height:150px"></div>
+  <div class="abs" id="endTag" style="left:0;right:0;top:590px;text-align:center;font:600 40px/1.4 Lora;color:#E2C27F;font-style:italic">Guiding Your Finances,<br>Securing Your Future.</div>
+  <div class="abs" id="endWeb" style="left:0;right:0;top:770px;text-align:center;font:700 50px Inter;color:#fff">www.accountingharbor.com</div>
+  <div class="abs" id="endBtn" style="left:0;right:0;top:880px;display:flex;justify-content:center"><div id="btn" style="padding:22px 56px;border-radius:50px;background:linear-gradient(135deg,#E2C27F,#C49A4A);font:800 38px Montserrat;color:#0E2A4D">Let's Talk →</div></div>
+  <div class="abs" id="endEp" style="left:0;right:0;top:1030px;text-align:center;font:700 24px Montserrat;letter-spacing:5px;color:#8FA3BD">HARBOR TALKS · EPISODE 1</div>
+  <div class="abs" id="stage" style="left:90px;right:90px;top:1120px;height:600px;border-radius:44px;background:linear-gradient(180deg,#FBF7F0,#EFE6D6);overflow:hidden"></div>
+  <svg class="char" id="cMaya3" viewBox="0 0 600 800" style="left:120px;top:1170px;width:410px;height:547px"></svg>
+  <svg class="char" id="cNora3" viewBox="0 0 600 800" style="left:550px;top:1170px;width:410px;height:547px"></svg>
+</div>
+
+<div id="badge" class="abs"><i></i>HARBOR TALKS · EP 1</div>
+<div id="hook" class="abs">Making money…<br>but <em>no cash?</em></div>
+<div id="sub" class="abs"><div class="who"></div><div class="txt"></div></div>
+
+<script>
+const TL=__TIMELINE__;
+const L=TL.lines, FPS=TL.fps;
+const C=x=>Math.max(0,Math.min(1,x)), eo=x=>1-Math.pow(1-C(x),3);
+const eb=x=>{x=C(x);const c1=1.5,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const a=(t,s,d)=>eo((t-s)/d), $=id=>document.getElementById(id);
+const st=i=>L[i].start, en=i=>L[i].end;
+// shot list: [id, start, end]
+const cut=(i)=>(en(i-1)+st(i))/2;
+const SHOTS=[["shotMaya",0,cut(1)],["shotNora",cut(1),cut(2)],["shotMaya",cut(2),cut(3)],["shotNora",cut(3),st(4)-0.12],["shotInsert",st(4)-0.12,cut(5)],["shotCafe",cut(5),cut(7)],["shotEnd",cut(7),TL.total+1]];
+window.SHOTS=SHOTS.map(s=>[s[0],s[1],s[2]]);
+function mo(who,t){const f=Math.round(t*FPS);return (TL.mouth[who][f]||0)}
+function blink(t,off){const p=((t+off)%3.4);return p<0.12?Math.sin(p/0.12*Math.PI):0}
+function st8(who,t,extra){const m=mo(who,t);return Object.assign({m, blink:blink(t,who==="maya"?0:1.7), bob:Math.sin(t*1.6+(who==="maya"?0:1))*3 - m*3, tilt:Math.sin(t*0.9+(who==="maya"?0:2))*1.5 + m*Math.sin(t*7)*1.2},extra||{})}
+function setTime(t){
+  let active=null;
+  for(const [id,s,e] of SHOTS){ if(t>=s&&t<e) active=[id,s,e]; }
+  ["shotMaya","shotNora","shotInsert","shotCafe","shotEnd"].forEach(id=>$(id).style.opacity=0);
+  const [sid,s0,e0]=active; const sh=$(sid); sh.style.opacity=1;
+  const k=(t-s0)/(e0-s0);
+  // per-shot camera: slow push-in
+  const zoom=1+0.04*C(k);
+  sh.querySelectorAll('.char').forEach(c=>{});
+  // speaking line
+  const cur=L.find(x=>t>=x.start-0.1&&t<x.end+0.15);
+  // Maya close-up
+  if(sid==="shotMaya"){
+    const worry = (t<cut(1)) ? 0.8 : 0.4;
+    const smile = (t<cut(1)) ? 0.0 : 0.25;
+    const g = (t<cut(1)) ? a(t,1.2,0.5)*(1-a(t,3.6,0.4)) : 0;
+    $("cMaya").innerHTML=drawCharacter("maya",st8("maya",t,{worry,smile,brow:(t<cut(1)?0.4:-0.2),gesture:g}));
+    $("cMaya").style.transform=`scale(${zoom})`; $("cMaya").style.transformOrigin="50% 30%";
+  }
+  if(sid==="shotNora"){
+    const g = (t>cut(3)) ? a(t,st(3)+0.4,0.5) : 0;
+    $("cNora").innerHTML=drawCharacter("nora",st8("nora",t,{smile:0.45,brow:(t<cut(2)?0.5:0.1),gesture:g}));
+    $("cNora").style.transform=`scale(${zoom})`; $("cNora").style.transformOrigin="50% 30%";
+  }
+  if(sid==="shotInsert"){
+    const l=t-s0;
+    const ip=a(l,0,0.5); $("ins").style.opacity=ip; $("ins").style.transform=`translateY(${(1-ip)*60}px) scale(${0.96+0.04*ip})`;
+    [...document.querySelectorAll('.hrow')].forEach((r,i)=>{const s=st(4)+0.9+i*1.25;const p=a(t,s,0.4);r.style.opacity=p;r.style.transform=`translateX(${(1-p)*-80}px)`});
+    $("cNoraPip").innerHTML=drawCharacter("nora",st8("nora",t,{smile:0.4}));
+    const pp=eb((l-0.3)/0.5); $("pip").style.transform=`scale(${pp})`;
+  }
+  if(sid==="shotCafe"){
+    const l=t-s0;
+    $("cMaya2").innerHTML=drawCharacter("maya",st8("maya",t,{worry:0.5,smile:0.2,tilt:3+mo("maya",t)*2}));
+    const g=a(t,st(6)+1.2,0.5)*(1-a(t,en(6)-0.3,0.3));
+    $("cNora2").innerHTML=drawCharacter("nora",st8("nora",t,{smile:0.55,tilt:-3,gesture:g}));
+    const cz=1+0.05*C(k); [$("cMaya2"),$("cNora2")].forEach(c=>{c.style.transform=`scale(${cz})`;c.style.transformOrigin="50% 100%"});
+    [["chip1",st(6)+0.6],["chip2",st(6)+2.4]].forEach(([id,s])=>{const p=eb((t-s)/0.45);const el=$(id);el.style.opacity=C((t-s)/0.15);el.style.transform=`scale(${p})`});
+  }
+  if(sid==="shotEnd"){
+    const l=t-s0;
+    const pp=eb((l-0.1)/0.5); $("endPlate").style.opacity=C(l/0.2); $("endPlate").style.transform=`scale(${pp})`;
+    [["endTag",0.6],["endWeb",1.1],["endBtn",1.5],["endEp",1.8]].forEach(([id,s])=>{const p=a(l,s,0.5);$(id).style.opacity=p;$(id).style.transform=`translateY(${(1-p)*40}px)`});
+    const cp=a(l,1.0,0.7);
+    $("cMaya3").innerHTML=drawCharacter("maya",st8("maya",t,{smile:0.7,gesture:a(l,1.6,0.5)}));
+    $("cNora3").innerHTML=drawCharacter("nora",st8("nora",t,{smile:0.7}));
+    $("stage").style.opacity=cp;$("stage").style.transform=`translateY(${(1-cp)*60}px)`;[$("cMaya3"),$("cNora3")].forEach(c=>{c.style.opacity=cp;c.style.transform=`translateY(${(1-cp)*120}px)`});
+    $("btn").style.transform=`scale(${l>2.4?1+0.05*Math.sin((l-2.4)*5):1})`;
+  }
+  // overlays
+  const hp=a(t,0.15,0.4)*(1-a(t,cut(1)-0.5,0.4)); $("hook").style.opacity=hp; $("hook").style.transform=`translateY(${(1-a(t,0.15,0.4))*-30}px) scale(${0.9+0.1*a(t,0.15,0.4)})`;
+  $("badge").style.opacity=(sid==="shotEnd")?0:1;
+  // subtitles
+  const sub=$("sub");
+  if(cur && sid!=="shotEnd"){
+    const who=cur.who, p=a(t,cur.start-0.1,0.15);
+    sub.style.opacity=p;
+    const w=sub.querySelector('.who'); w.textContent=who==="maya"?"MAYA · BUSINESS OWNER":"NORA · FINANCIAL EXPERT";
+    w.style.background=who==="maya"?"#2F6DB5":"#0E2A4D"; w.style.color=who==="maya"?"#fff":"#E2C27F";
+    sub.querySelector('.txt').textContent=cur.text;
+  } else sub.style.opacity=0;
+}
+setTime(0);
+</script>
+</body></html>

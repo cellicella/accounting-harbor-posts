@@ -1,0 +1,34 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><script src="characters.js"></script><style>
+*{margin:0;padding:0;box-sizing:border-box}body{width:2000px;height:1250px;background:#FBF7F0;font-family:Inter;color:#0E2A4D;position:relative}
+h1{position:absolute;left:60px;top:44px;font:800 48px Montserrat}h1 span{color:#C49A4A}
+.p{position:absolute;top:140px;width:920px;height:1060px;border-radius:30px;background:#fff;box-shadow:0 20px 40px -24px rgba(14,42,77,.35);overflow:hidden}
+.p svg.main{position:absolute;left:0;top:120px;width:480px;height:640px}
+.ex{position:absolute;top:150px;width:150px;height:200px}
+.info{position:absolute;left:500px;top:420px;right:40px}
+.nm{position:absolute;left:40px;top:34px;font:800 46px Montserrat}.rl{position:absolute;left:42px;top:94px;font:700 20px Montserrat;letter-spacing:3px}
+.info h4{font:800 17px Montserrat;letter-spacing:2px;color:#C49A4A;margin-top:18px}.info p{font:400 20px/1.45 Inter;color:#3A4D66;margin-top:4px}
+.sw{position:absolute;left:40px;bottom:40px;display:flex;gap:10px}.sw i{width:54px;height:54px;border-radius:14px;display:block;border:1px solid #eee}
+.lbl{position:absolute;top:350px;font:600 14px Montserrat;color:#8A97A8;width:150px;text-align:center}
+</style></head><body>
+<h1>Harbor Talks · <span>Recurring Characters</span></h1>
+<div class="p" style="left:50px"><div class="nm">Maya</div><div class="rl" style="color:#2F6DB5">BUSINESS OWNER</div>
+ <svg class="main" viewBox="0 0 600 800" id="m0"></svg>
+ <svg class="ex" style="left:500px" viewBox="150 150 300 400" id="m1"></svg><svg class="ex" style="left:660px" viewBox="150 150 300 400" id="m2"></svg>
+ <div class="lbl" style="left:500px">Talking</div><div class="lbl" style="left:660px">Worried</div>
+ <div class="info"><h4>PERSONALITY</h4><p>Friendly, expressive, hard-working. Runs a growing small business and is honest about her money struggles. She asks the questions viewers are thinking.</p>
+ <h4>LOOK</h4><p>Long dark-brown hair with a side-swept fringe, a medium-blue open cardigan over a cream top, a gold pendant and stud earrings. Smart casual.</p>
+ <h4>VOICE</h4><p>Bright and energetic, American English (AI voice "Bella", slightly faster pace).</p><h4>SETTING</h4><p>Her shop office: warm cream walls, product shelves, window light, a plant.</p></div>
+ <div class="sw"><i style="background:#2F6DB5"></i><i style="background:#F6F1E8"></i><i style="background:#3A2318"></i><i style="background:#E9B996"></i><i style="background:#E2C27F"></i></div></div>
+<div class="p" style="left:1030px"><div class="nm">Nora</div><div class="rl" style="color:#C49A4A">FINANCIAL EXPERT</div>
+ <svg class="main" viewBox="0 0 600 800" id="n0"></svg>
+ <svg class="ex" style="left:500px" viewBox="150 150 300 400" id="n1"></svg><svg class="ex" style="left:660px" viewBox="150 150 300 400" id="n2"></svg>
+ <div class="lbl" style="left:500px">Explaining</div><div class="lbl" style="left:660px">Smiling</div>
+ <div class="info"><h4>PERSONALITY</h4><p>Calm, confident, warm. Explains accounting in plain language and never talks down to anyone. The trusted expert voice of the series.</p>
+ <h4>LOOK</h4><p>Sleek black hair in a low bun, gold-rimmed glasses, gold hoop earrings, a navy tailored blazer with a gold pin over a white blouse.</p>
+ <h4>VOICE</h4><p>Warm, measured and reassuring, American English (AI voice "Heart", slightly slower pace).</p><h4>SETTING</h4><p>Modern office: city-view window, navy bookshelves with gold binders.</p></div>
+ <div class="sw"><i style="background:#0E2A4D"></i><i style="background:#FFFFFF"></i><i style="background:#1C1412"></i><i style="background:#A9714E"></i><i style="background:#C49A4A"></i></div></div>
+<script>
+const d=(id,w,s)=>document.getElementById(id).innerHTML=drawCharacter(w,s);
+d('m0','maya',{smile:0.5});d('m1','maya',{m:0.7,smile:0.3});d('m2','maya',{worry:1,brow:0.5,smile:0});
+d('n0','nora',{smile:0.55});d('n1','nora',{m:0.6,smile:0.4,brow:0.4});d('n2','nora',{smile:1});
+</script></body></html>
