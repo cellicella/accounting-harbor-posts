@@ -16,3 +16,4 @@
 | 12 | Credit Card Reconciliation: Small Errors, Big Problems (VIDEO, card + magnifier scan) | videos/day12-credit-card-reconciliation.mp4 | Instagram Reel, Facebook Reel, LinkedIn video | 2026-12-13 |
 | 13 | Are You Paying the Same Bill Twice? (VIDEO with AI voice-over + captions, Kokoro af_heart) | videos/day13-paying-same-bill-twice.mp4 | Instagram Reel, Facebook Reel, LinkedIn video | 2026-12-14 |
 | HT-1 | Harbor Talks Ep 1: Making Money But No Cash? (2D animated conversation, Maya & Nora) | harbor-talks/ep01/ | Instagram Reel (AI label), Facebook Reel, LinkedIn video | 2026-12-15 |
+| 14 | Late Invoices Are Costing You More Than You Think (true-cost receipt poster) | posts/day14-late-invoices-cost.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-16 |
