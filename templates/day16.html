@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--navy:#0E2A4D;--navy2:#163A66;--gold:#C49A4A;--gold2:#E2C27F;--cream:#FBF7F0;--mint:#D8F0E4;--mintD:#3F9A73;--pink:#F8DDE3;--pinkD:#C9667F;--lav:#E6E0F5}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:var(--cream);font-family:Inter,sans-serif;color:var(--navy);position:relative}
+.abs{position:absolute}
+.logo{position:absolute;left:64px;top:46px;height:96px}
+.tag{position:absolute;right:64px;top:62px;padding:12px 22px;border-radius:30px;background:var(--navy);color:var(--gold2);font:700 17px Montserrat;letter-spacing:3px}
+h1{position:absolute;left:64px;right:64px;top:182px;font:800 57px/1.08 Montserrat;letter-spacing:-1.5px}
+h1 em{font-style:normal;color:var(--gold)}
+/* planner */
+.plan{position:absolute;left:64px;right:64px;top:350px;height:400px;border-radius:30px;background:#fff;box-shadow:0 30px 60px -30px rgba(14,42,77,.45);padding:26px 28px;border:1px solid rgba(196,154,74,.45)}
+.plan .hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.plan .hd b{font:600 30px Lora}
+.plan .hd small{font:700 15px Montserrat;letter-spacing:3px;color:#8A97A8}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;height:300px}
+.d{border-radius:18px;background:#F6F3EE;display:flex;flex-direction:column;align-items:center;padding-top:14px;position:relative;overflow:hidden}
+.d .n{font:800 17px Montserrat;letter-spacing:2px;color:#8A97A8}
+.d .blk{position:absolute;left:8px;right:8px;bottom:10px;top:54px;border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;font:700 14px/1.25 Montserrat;padding:6px}
+.wk .blk{background:linear-gradient(160deg,#163A66,#0E2A4D);color:#E2C27F}
+.we{background:#FDF1F3}
+.we .n{color:#C9667F}
+.we .blk{background:#F8DDE3;color:#A9455F;flex-direction:column;gap:8px}
+.we .blk span{text-decoration:line-through;text-decoration-thickness:3px;opacity:.75}
+.strike{position:absolute;left:4px;right:4px;top:48%;height:6px;background:#C9667F;transform:rotate(-24deg);border-radius:3px;opacity:.9}
+.sticker{position:absolute;right:58px;top:600px;transform:rotate(-8deg);background:var(--mintD);color:#fff;font:800 28px/1.1 Montserrat;padding:18px 24px;border-radius:22px;border:6px solid #fff;box-shadow:0 18px 30px -10px rgba(63,154,115,.6);text-align:center;z-index:5}
+.sticker small{display:block;font:600 16px Inter;opacity:.9;margin-top:4px}
+/* services */
+.svh{position:absolute;left:64px;top:784px;font:800 30px Montserrat}
+.svh em{font-style:normal;color:var(--mintD)}
+.grid{position:absolute;left:64px;right:64px;top:836px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.g{background:#fff;border-radius:20px;padding:18px 18px;display:flex;align-items:center;gap:14px;box-shadow:0 12px 24px -14px rgba(14,42,77,.3);border:1px solid rgba(14,42,77,.07);height:112px}
+.g i{flex:none;width:52px;height:52px;border-radius:15px;display:flex;align-items:center;justify-content:center}
+.g b{font:700 19px/1.22 Montserrat}
+.cta{position:absolute;left:64px;right:64px;top:1112px;height:82px;border-radius:41px;background:var(--navy);display:flex;align-items:center;justify-content:space-between;padding:0 11px 0 34px;box-shadow:0 14px 28px -12px rgba(14,42,77,.45)}
+.cta .l{font:700 24px Montserrat;color:#fff}
+.cta .l small{display:block;font:400 16px Inter;color:var(--gold2);margin-top:3px}
+.cta .btn{height:60px;padding:0 28px;border-radius:30px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);font:800 20px Montserrat;display:flex;align-items:center}
+.ftr{position:absolute;left:0;right:0;bottom:0;height:130px;background:var(--navy)}
+.ftr:before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold))}
+.svc{position:absolute;top:26px;left:0;right:0;display:flex;justify-content:center;gap:34px;font:600 19px Montserrat;color:#fff}
+.svc span,.contact span{display:flex;align-items:center;gap:9px}
+.contact{position:absolute;top:76px;left:0;right:0;display:flex;justify-content:center;gap:40px;font:500 21px Inter;color:var(--gold2)}
+</style></head><body>
+<svg class="abs" style="left:0;top:0" width="1080" height="20"><rect width="1080" height="10" fill="#0E2A4D"/><rect y="10" width="1080" height="4" fill="#C49A4A"/></svg>
+<img class="logo" src="assets/logo.png">
+<div class="tag">BOOKKEEPING SERVICES</div>
+<h1>Stop Spending Your <em>Weekends</em><br>on Bookkeeping</h1>
+
+<div class="plan">
+  <div class="hd"><b>Your week</b><small>SMALL BUSINESS OWNER PLANNER</small></div>
+  <div class="days">
+    <div class="d wk"><div class="n">MON</div><div class="blk">Run your business</div></div>
+    <div class="d wk"><div class="n">TUE</div><div class="blk">Serve customers</div></div>
+    <div class="d wk"><div class="n">WED</div><div class="blk">Grow sales</div></div>
+    <div class="d wk"><div class="n">THU</div><div class="blk">Lead your team</div></div>
+    <div class="d wk"><div class="n">FRI</div><div class="blk">Plan ahead</div></div>
+    <div class="d we"><div class="n">SAT</div><div class="blk"><span>Receipts</span><span>Invoices</span><span>Bank feeds</span></div><div class="strike"></div></div>
+    <div class="d we"><div class="n">SUN</div><div class="blk"><span>Reconciling</span><span>Spreadsheets</span><span>Bills</span></div><div class="strike"></div></div>
+  </div>
+</div>
+<div class="sticker">Weekends:<br>yours again ✓<small>We'll handle the books</small></div>
+
+<div class="svh">What we <em>take off your plate</em></div>
+<div class="grid">
+  <div class="g"><i style="background:var(--mint)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5z"/></svg></i><b>Monthly bookkeeping</b></div>
+  <div class="g"><i style="background:var(--lav)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><path d="M3 10l9-6 9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/></svg></i><b>Bank &amp; card reconciliation</b></div>
+  <div class="g"><i style="background:var(--pink)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></i><b>Accounts receivable</b></div>
+  <div class="g"><i style="background:#FBE9C9"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="M8 2v4M16 2v4M4 10h16"/></svg></i><b>Accounts payable</b></div>
+  <div class="g"><i style="background:var(--mint)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></i><b>Financial reports</b></div>
+  <div class="g"><i style="background:var(--lav)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0E2A4D" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg></i><b>QuickBooks support</b></div>
+</div>
+
+<div class="cta">
+  <div class="l">Get your weekends back.<small>Bookkeeping for U.S. small businesses · kokila@accountingharbor.com</small></div>
+  <div class="btn">Let's Talk →</div>
+</div>
+
+<div class="ftr">
+  <div class="svc">
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h6"/></svg>Bookkeeping Services</span>
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>QuickBooks Support</span>
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Financial Reporting</span>
+  </div>
+  <div class="contact">
+    <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>www.accountingharbor.com</span>
+    <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 013 5a2 2 0 012-2z"/></svg>+1 646-814-3467</span>
+  </div>
+</div>
+</body></html>

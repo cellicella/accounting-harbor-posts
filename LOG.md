@@ -18,3 +18,4 @@
 | HT-1 | Harbor Talks Ep 1: Making Money But No Cash? (2D animated conversation, Maya & Nora) | harbor-talks/ep01/ | Instagram Reel (AI label), Facebook Reel, LinkedIn video | 2026-12-15 |
 | 14 | Late Invoices Are Costing You More Than You Think (true-cost receipt poster) | posts/day14-late-invoices-cost.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-16 |
 | 15 | QuickBooks Should Make Your Life Easier (messy vs clean setup split) | posts/day15-quickbooks-easier.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-17 |
+| 16 | Stop Spending Your Weekends on Bookkeeping (service promo, weekly planner) | posts/day16-weekends-bookkeeping.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-18 |
