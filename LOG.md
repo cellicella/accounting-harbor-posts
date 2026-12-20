@@ -20,3 +20,4 @@
 | 15 | QuickBooks Should Make Your Life Easier (messy vs clean setup split) | posts/day15-quickbooks-easier.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-17 |
 | 16 | Stop Spending Your Weekends on Bookkeeping (service promo, weekly planner) | posts/day16-weekends-bookkeeping.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-18 |
 | 17 | 5 Expenses Every Business Owner Should Review (clipboard checklist) | posts/day17-expenses-to-review.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-19 |
+| 18 | Can Your Business Afford to Hire? (hidden-cost iceberg + 3 checks) | posts/day18-afford-to-hire.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-20 |

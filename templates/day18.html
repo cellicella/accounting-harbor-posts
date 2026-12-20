@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--navy:#0E2A4D;--navy2:#163A66;--gold:#C49A4A;--gold2:#E2C27F;--cream:#FBF7F0;--mint:#D8F0E4;--mintD:#3F9A73;--pink:#F8DDE3;--pinkD:#C9667F;--lav:#E6E0F5;--sand:#FBE9C9}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:var(--cream);font-family:Inter,sans-serif;color:var(--navy);position:relative}
+.abs{position:absolute}
+.logo{position:absolute;left:64px;top:46px;height:96px}
+.tag{position:absolute;right:64px;top:62px;padding:12px 22px;border-radius:30px;background:var(--navy);color:var(--gold2);font:700 17px Montserrat;letter-spacing:3px}
+h1{position:absolute;left:64px;right:64px;top:180px;font:800 58px/1.08 Montserrat;letter-spacing:-1.5px}
+h1 em{font-style:normal;color:var(--gold)}
+/* clipboard */
+.board{position:absolute;left:84px;right:84px;top:372px;height:716px;border-radius:30px;background:linear-gradient(160deg,#163A66,#0E2A4D);box-shadow:0 40px 70px -30px rgba(14,42,77,.6);padding:58px 26px 26px}
+.clip{position:absolute;left:50%;top:-30px;width:220px;height:74px;margin-left:-110px;border-radius:18px;background:linear-gradient(180deg,#E9CD8E,#B8893A);box-shadow:0 10px 20px rgba(0,0,0,.25)}
+.clip:after{content:"";position:absolute;left:50%;top:14px;width:70px;height:22px;margin-left:-35px;border-radius:11px;background:#0E2A4D}
+.paper{background:#fff;border-radius:18px;height:100%;padding:22px 30px 18px;position:relative}
+.paper .ph{display:flex;align-items:baseline;justify-content:space-between;border-bottom:2px solid #EFE8DC;padding-bottom:12px;margin-bottom:6px}
+.paper .ph b{font:600 30px Lora}
+.paper .ph small{font:700 15px Montserrat;letter-spacing:3px;color:#8A97A8}
+.row{display:flex;align-items:center;gap:18px;padding:14px 0;border-bottom:1px dashed #E6DFD2}
+.row:last-of-type{border-bottom:none}
+.cb{flex:none;width:40px;height:40px;border-radius:10px;border:3px solid var(--mintD);display:flex;align-items:center;justify-content:center}
+.n{flex:none;width:58px;height:58px;border-radius:16px;display:flex;align-items:center;justify-content:center;font:800 24px Montserrat}
+.tx b{display:block;font:700 25px/1.2 Montserrat}
+.tx span{display:block;font:500 19px/1.35 Inter;color:#4A5B72;margin-top:3px}
+.tx span i{font-style:normal;color:var(--gold);font-weight:700}
+.tip{position:absolute;left:30px;right:30px;bottom:18px;display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:14px;background:#FBF3E2;font:600 18px Inter;color:#6B5320}
+.cta{position:absolute;left:64px;right:64px;top:1112px;height:82px;border-radius:41px;background:var(--navy);display:flex;align-items:center;justify-content:space-between;padding:0 11px 0 34px;box-shadow:0 14px 28px -12px rgba(14,42,77,.45)}
+.cta .l{font:700 23px Montserrat;color:#fff}
+.cta .l small{display:block;font:400 16px Inter;color:var(--gold2);margin-top:3px}
+.cta .btn{height:60px;padding:0 28px;border-radius:30px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);font:800 20px Montserrat;display:flex;align-items:center}
+.ftr{position:absolute;left:0;right:0;bottom:0;height:130px;background:var(--navy)}
+.ftr:before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold))}
+.svc{position:absolute;top:26px;left:0;right:0;display:flex;justify-content:center;gap:34px;font:600 19px Montserrat;color:#fff}
+.svc span,.contact span{display:flex;align-items:center;gap:9px}
+.contact{position:absolute;top:76px;left:0;right:0;display:flex;justify-content:center;gap:46px;font:500 22px Inter;color:var(--gold2)}
+
+.sub{position:absolute;left:64px;top:326px;font:500 23px Inter;color:#4A5B72}
+.ice{position:absolute;left:64px;top:380px;width:952px;height:440px}
+.lbl{position:absolute;display:flex;align-items:center;gap:14px}
+.above{left:430px;top:28px;font:700 27px Montserrat;color:var(--navy)}
+.above small{display:block;font:500 18px Inter;color:#6B7A8F;margin-top:2px}
+.below{left:440px;color:#fff;font:600 24px Inter}
+.below i{flex:none;width:12px;height:12px;border-radius:50%;background:var(--gold2)}
+.wl{position:absolute;left:440px;top:124px;font:700 15px Montserrat;letter-spacing:3px;color:var(--gold2)}
+.chk-h{position:absolute;left:64px;top:846px;font:800 25px Montserrat}
+.chk-h span{color:var(--gold)}
+.cards{position:absolute;left:64px;right:64px;top:892px;display:flex;gap:20px}
+.card{flex:1;height:200px;border-radius:22px;background:#fff;border:1.5px solid #ECE4D6;padding:22px 22px;box-shadow:0 14px 30px -20px rgba(14,42,77,.35)}
+.card .ic{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.card b{display:block;font:800 22px Montserrat;margin-bottom:6px}
+.card span{display:block;font:500 17px/1.38 Inter;color:#4A5B72}
+</style></head><body>
+<svg class="abs" style="left:0;top:0" width="1080" height="20"><rect width="1080" height="10" fill="#0E2A4D"/><rect y="10" width="1080" height="4" fill="#C49A4A"/></svg>
+<img class="logo" src="assets/logo.png">
+<div class="tag">HIRING DECISION</div>
+<h1>Can Your Business<br><em>Afford to Hire?</em></h1>
+<div class="sub">The salary is only the part you can see.</div>
+
+<div class="ice">
+<svg width="952" height="440" viewBox="0 0 952 440">
+ <defs>
+  <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F4C80"/><stop offset="1" stop-color="#0E2A4D"/></linearGradient>
+  <linearGradient id="ib" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6E0F5" stop-opacity=".95"/><stop offset="1" stop-color="#D8F0E4" stop-opacity=".55"/></linearGradient>
+ </defs>
+ <rect x="0" y="110" width="952" height="330" rx="28" fill="url(#w)"/>
+ <path d="M24 110 Q60 102 96 110 T168 110" stroke="#E2C27F" stroke-width="0" fill="none"/>
+ <polygon points="110,112 300,112 372,172 408,262 378,352 300,418 168,424 80,362 46,256 74,166" fill="url(#ib)"/>
+ <polygon points="150,150 250,150 300,200 320,262 290,330 230,370" fill="#fff" opacity=".18"/>
+ <polygon points="110,111 168,52 204,22 236,46 262,40 300,111" fill="#fff" stroke="#C8D3E3" stroke-width="3" stroke-linejoin="round"/>
+ <polygon points="204,22 236,46 262,40 300,111 240,111" fill="#E6E0F5"/>
+ <line x1="0" y1="111" x2="952" y2="111" stroke="#E2C27F" stroke-width="4" stroke-dasharray="14 10"/>
+ <path d="M316 68 L466 68" stroke="#0E2A4D" stroke-width="3" stroke-dasharray="4 6"/>
+ <circle cx="312" cy="68" r="6" fill="#C49A4A"/>
+</svg>
+<div class="lbl above">Salary<small>The cost everyone plans for</small></div>
+<div class="wl">BELOW THE SURFACE</div>
+<div class="lbl below" style="top:166px"><i></i>Employer payroll taxes</div>
+<div class="lbl below" style="top:218px"><i></i>Benefits &amp; insurance</div>
+<div class="lbl below" style="top:270px"><i></i>Equipment, software &amp; licenses</div>
+<div class="lbl below" style="top:322px"><i></i>Recruiting &amp; onboarding time</div>
+<div class="lbl below" style="top:374px"><i></i>Training before they're fully productive</div>
+</div>
+
+<div class="chk-h">Before you hire, <span>check these 3 things:</span></div>
+<div class="cards">
+ <div class="card"><div class="ic" style="background:var(--mint)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3F9A73" stroke-width="2.4" stroke-linecap="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div><b>Steady profit</b><span>Can monthly profit cover the <i style="font-style:normal;font-weight:700;color:#0E2A4D">full</i> cost, not just salary?</span></div>
+ <div class="card"><div class="ic" style="background:var(--sand)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#B8893A" stroke-width="2.4" stroke-linecap="round"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M16 12.5h2M3 10h18"/></svg></div><b>Cash cushion</b><span>Can your cash cover the first months of a new hire?</span></div>
+ <div class="card"><div class="ic" style="background:var(--pink)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C9667F" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="#C9667F"/></svg></div><b>Clear return</b><span>Will this role bring in revenue or free up your time to grow?</span></div>
+</div>
+<div class="cta">
+  <div class="l">Planning to grow your team?<small>Clear monthly numbers to plan your next hire with confidence</small></div>
+  <div class="btn">Let's Talk →</div>
+</div>
+
+<div class="ftr">
+  <div class="svc">
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h6"/></svg>Bookkeeping Services</span>
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>QuickBooks Support</span>
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Financial Reporting</span>
+  </div>
+  <div class="contact">
+    <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>www.accountingharbor.com</span>
+    <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 013 5a2 2 0 012-2z"/></svg>+1 646-814-3467</span>
+  </div>
+</div>
+</body></html>
