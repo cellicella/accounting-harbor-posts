@@ -21,3 +21,4 @@
 | 16 | Stop Spending Your Weekends on Bookkeeping (service promo, weekly planner) | posts/day16-weekends-bookkeeping.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-18 |
 | 17 | 5 Expenses Every Business Owner Should Review (clipboard checklist) | posts/day17-expenses-to-review.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-19 |
 | 18 | Can Your Business Afford to Hire? (hidden-cost iceberg + 3 checks) | posts/day18-afford-to-hire.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-20 |
+| 19 | Revenue Is Growing. Is Your Profit Growing Too? (revenue vs profit gap chart + 4 leaks) | posts/day19-revenue-vs-profit.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-21 |
