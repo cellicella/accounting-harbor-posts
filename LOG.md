@@ -23,3 +23,4 @@
 | 18 | Can Your Business Afford to Hire? (hidden-cost iceberg + 3 checks) | posts/day18-afford-to-hire.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-20 |
 | 19 | Revenue Is Growing. Is Your Profit Growing Too? (revenue vs profit gap chart + 4 leaks) | posts/day19-revenue-vs-profit.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-21 |
 | 20 | Know Your Numbers Before Your Next Investment (investment readiness dashboard, 5 numbers) | posts/day20-know-your-numbers.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-22 |
+| 21 | Your Bank Balance Isn't Your Real Number (insight-driven: top-impression theme; banking app mockup + 5 hidden items) | posts/day21-bank-balance-real-number.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-23 |
