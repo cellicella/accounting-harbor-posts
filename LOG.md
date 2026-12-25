@@ -25,3 +25,4 @@
 | 20 | Know Your Numbers Before Your Next Investment (investment readiness dashboard, 5 numbers) | posts/day20-know-your-numbers.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-22 |
 | 21 | Your Bank Balance Isn't Your Real Number (insight-driven: top-impression theme; banking app mockup + 5 hidden items) | posts/day21-bank-balance-real-number.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-23 |
 | — | Merry Christmas greeting (navy/gold festive, ornaments + holly) | posts/christmas-2026.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-25 |
+| 22 | Is Your Business Ready for Tax Season? (2026 Books folder + year-end checklist) | posts/tax-season-ready.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-25 |
