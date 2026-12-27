@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--navy:#0E2A4D;--navy2:#163A66;--gold:#C49A4A;--gold2:#E2C27F;--cream:#FBF7F0;--mint:#D8F0E4;--mintD:#3F9A73;--pink:#F8DDE3;--pinkD:#C9667F;--lav:#E6E0F5;--sand:#FBE9C9}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:var(--cream);font-family:Inter,sans-serif;color:var(--navy);position:relative}
+.abs{position:absolute}
+.logo{position:absolute;left:64px;top:46px;height:96px}
+.tag{position:absolute;right:64px;top:62px;padding:12px 22px;border-radius:30px;background:var(--navy);color:var(--gold2);font:700 17px Montserrat;letter-spacing:3px}
+h1{position:absolute;left:64px;right:64px;top:180px;font:800 58px/1.08 Montserrat;letter-spacing:-1.5px}
+h1 em{font-style:normal;color:var(--gold)}
+/* clipboard */
+.board{position:absolute;left:84px;right:84px;top:372px;height:716px;border-radius:30px;background:linear-gradient(160deg,#163A66,#0E2A4D);box-shadow:0 40px 70px -30px rgba(14,42,77,.6);padding:58px 26px 26px}
+.clip{position:absolute;left:50%;top:-30px;width:220px;height:74px;margin-left:-110px;border-radius:18px;background:linear-gradient(180deg,#E9CD8E,#B8893A);box-shadow:0 10px 20px rgba(0,0,0,.25)}
+.clip:after{content:"";position:absolute;left:50%;top:14px;width:70px;height:22px;margin-left:-35px;border-radius:11px;background:#0E2A4D}
+.paper{background:#fff;border-radius:18px;height:100%;padding:22px 30px 18px;position:relative}
+.paper .ph{display:flex;align-items:baseline;justify-content:space-between;border-bottom:2px solid #EFE8DC;padding-bottom:12px;margin-bottom:6px}
+.paper .ph b{font:600 30px Lora}
+.paper .ph small{font:700 15px Montserrat;letter-spacing:3px;color:#8A97A8}
+.row{display:flex;align-items:center;gap:18px;padding:14px 0;border-bottom:1px dashed #E6DFD2}
+.row:last-of-type{border-bottom:none}
+.cb{flex:none;width:40px;height:40px;border-radius:10px;border:3px solid var(--mintD);display:flex;align-items:center;justify-content:center}
+.n{flex:none;width:58px;height:58px;border-radius:16px;display:flex;align-items:center;justify-content:center;font:800 24px Montserrat}
+.tx b{display:block;font:700 25px/1.2 Montserrat}
+.tx span{display:block;font:500 19px/1.35 Inter;color:#4A5B72;margin-top:3px}
+.tx span i{font-style:normal;color:var(--gold);font-weight:700}
+.tip{position:absolute;left:30px;right:30px;bottom:18px;display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:14px;background:#FBF3E2;font:600 18px Inter;color:#6B5320}
+.cta{position:absolute;left:64px;right:64px;top:1112px;height:82px;border-radius:41px;background:var(--navy);display:flex;align-items:center;justify-content:space-between;padding:0 11px 0 34px;box-shadow:0 14px 28px -12px rgba(14,42,77,.45)}
+.cta .l{font:700 23px Montserrat;color:#fff}
+.cta .l small{display:block;font:400 16px Inter;color:var(--gold2);margin-top:3px}
+.cta .btn{height:60px;padding:0 28px;border-radius:30px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);font:800 20px Montserrat;display:flex;align-items:center}
+.ftr{position:absolute;left:0;right:0;bottom:0;height:130px;background:var(--navy)}
+.ftr:before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold))}
+.svc{position:absolute;top:26px;left:0;right:0;display:flex;justify-content:center;gap:34px;font:600 19px Montserrat;color:#fff}
+.svc span,.contact span{display:flex;align-items:center;gap:9px}
+.contact{position:absolute;top:76px;left:0;right:0;display:flex;justify-content:center;gap:46px;font:500 22px Inter;color:var(--gold2)}
+
+h1{font-size:57px}
+.sub{position:absolute;left:64px;right:64px;top:322px;font:500 22px Inter;color:#4A5B72}
+.tagw{position:absolute;left:64px;top:400px;width:952px;height:676px;filter:drop-shadow(0 30px 40px rgba(14,42,77,.35))}
+.tagb{position:absolute;inset:0;background:linear-gradient(160deg,#1B4272,#0E2A4D);clip-path:polygon(118px 0,100% 0,100% 100%,118px 100%,0 50%);border-radius:24px}
+.hole{position:absolute;left:44px;top:316px;width:44px;height:44px;border-radius:50%;background:#FBF7F0;border:6px solid #C49A4A}
+.th{position:absolute;left:140px;right:34px;top:30px;display:flex;justify-content:space-between;align-items:center}
+.th b{font:800 17px Montserrat;letter-spacing:4px;color:#E2C27F}
+.th span{font:800 40px Lora;font-style:italic;color:#fff}
+.grid{position:absolute;left:140px;right:34px;top:98px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.c{height:174px;border-radius:18px;background:#FBF7F0;padding:20px 20px;position:relative}
+.c .ic{width:46px;height:46px;border-radius:13px;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.c b{display:block;font:800 21px/1.2 Montserrat;color:#0E2A4D}
+.c span{display:block;font:500 16.5px/1.38 Inter;color:#4A5B72;margin-top:5px}
+.chip{position:absolute;right:16px;top:18px;padding:5px 11px;border-radius:12px;font:800 12px Montserrat;letter-spacing:2px}
+</style></head><body>
+<svg class="abs" style="left:0;top:0" width="1080" height="20"><rect width="1080" height="10" fill="#0E2A4D"/><rect y="10" width="1080" height="4" fill="#C49A4A"/></svg>
+<img class="logo" src="assets/logo.png">
+<div class="tag">HIDDEN COSTS</div>
+<h1>The Hidden Cost of<br><em>Unorganized Records</em></h1>
+<div class="sub">Messy books never arrive as a bill, but you pay for them every month.</div>
+<div class="tagw"><div class="tagb"></div><div class="hole"></div>
+ <div class="th"><b>THE REAL PRICE OF MESSY BOOKS</b><span>$ ???</span></div>
+ <div class="grid"><div class="c"><div class="chip" style="background:#DDEBF7;color:#2D6CA8">TIME</div><div class="ic" style="background:#DDEBF7"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2D6CA8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg></div><b>Hours lost searching</b><span>Digging through folders for one receipt.</span></div><div class="c"><div class="chip" style="background:#FBE9C9;color:#8A6A2E">MONEY</div><div class="ic" style="background:#FBE9C9"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#B8893A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M9 3v4M15 3v4M10 15l4 0"/></svg></div><b>Late fees &amp; missed due dates</b><span>Bills slip through when nothing is tracked.</span></div><div class="c"><div class="chip" style="background:#FBE9C9;color:#8A6A2E">MONEY</div><div class="ic" style="background:#FBE9C9"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#B8893A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="13" height="10" rx="2"/><rect x="8" y="4" width="13" height="10" rx="2"/></svg></div><b>Duplicate vendor payments</b><span>The same invoice paid twice, unnoticed.</span></div><div class="c"><div class="chip" style="background:#FBE9C9;color:#8A6A2E">MONEY</div><div class="ic" style="background:#FBE9C9"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#B8893A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16M6 16l3-9 3 5 3-3 3 7"/></svg></div><b>Big year-end cleanups</b><span>Months of catch-up work at once.</span></div><div class="c"><div class="chip" style="background:#E6E0F5;color:#6B5BA8">RISK</div><div class="ic" style="background:#E6E0F5"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6B5BA8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 015 .5c0 1.5-2.5 2-2.5 3.5M12 17h.01"/></svg></div><b>Decisions on guesswork</b><span>No clear numbers when it's time to decide.</span></div><div class="c"><div class="chip" style="background:#F8DDE3;color:#A84F66">STRESS</div><div class="ic" style="background:#F8DDE3"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9667F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M4.5 7.5l2 2M17.5 14.5l2 2M3 12h3M18 12h3M4.5 16.5l2-2M17.5 9.5l2-2"/></svg></div><b>Scrambles for records</b><span>A lender or CPA asks, and the hunt begins.</span></div></div>
+</div>
+<div class="cta">
+  <div class="l">Stop paying the price of messy books<small>Organized monthly bookkeeping for U.S. small businesses</small></div>
+  <div class="btn">Let's Talk →</div>
+</div>
+
+<div class="ftr">
+  <div class="svc">
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h6"/></svg>Bookkeeping Services</span>
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>QuickBooks Support</span>
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Financial Reporting</span>
+  </div>
+  <div class="contact">
+    <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>www.accountingharbor.com</span>
+    <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 013 5a2 2 0 012-2z"/></svg>+1 646-814-3467</span>
+  </div>
+</div>
+</body></html>
