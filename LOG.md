@@ -28,3 +28,4 @@
 | 22 | Is Your Business Ready for Tax Season? (2026 Books folder + year-end checklist) | posts/tax-season-ready.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-25 |
 | 23 | What Happens When You Skip Monthly Reconciliation? (snowball timeline M1→Tax time) | posts/reconciliation-snowball.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-27 |
 | 24 | The Hidden Cost of Unorganized Records (price tag with 6 hidden costs: time/money/risk/stress) | posts/hidden-cost-records.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-27 |
+| 25 | 3 Financial Questions Every Business Owner Should Ask (speech bubbles → P&L, Cash Flow, Balance Sheet) | posts/three-financial-questions.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-28 |
