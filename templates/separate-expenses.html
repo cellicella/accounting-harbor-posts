@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--navy:#0E2A4D;--navy2:#163A66;--gold:#C49A4A;--gold2:#E2C27F;--cream:#FBF7F0;--mint:#D8F0E4;--mintD:#3F9A73;--pink:#F8DDE3;--pinkD:#C9667F;--lav:#E6E0F5;--sand:#FBE9C9}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:var(--cream);font-family:Inter,sans-serif;color:var(--navy);position:relative}
+.abs{position:absolute}
+.logo{position:absolute;left:64px;top:46px;height:96px}
+.tag{position:absolute;right:64px;top:62px;padding:12px 22px;border-radius:30px;background:var(--navy);color:var(--gold2);font:700 17px Montserrat;letter-spacing:3px}
+h1{position:absolute;left:64px;right:64px;top:180px;font:800 58px/1.08 Montserrat;letter-spacing:-1.5px}
+h1 em{font-style:normal;color:var(--gold)}
+/* clipboard */
+.board{position:absolute;left:84px;right:84px;top:372px;height:716px;border-radius:30px;background:linear-gradient(160deg,#163A66,#0E2A4D);box-shadow:0 40px 70px -30px rgba(14,42,77,.6);padding:58px 26px 26px}
+.clip{position:absolute;left:50%;top:-30px;width:220px;height:74px;margin-left:-110px;border-radius:18px;background:linear-gradient(180deg,#E9CD8E,#B8893A);box-shadow:0 10px 20px rgba(0,0,0,.25)}
+.clip:after{content:"";position:absolute;left:50%;top:14px;width:70px;height:22px;margin-left:-35px;border-radius:11px;background:#0E2A4D}
+.paper{background:#fff;border-radius:18px;height:100%;padding:22px 30px 18px;position:relative}
+.paper .ph{display:flex;align-items:baseline;justify-content:space-between;border-bottom:2px solid #EFE8DC;padding-bottom:12px;margin-bottom:6px}
+.paper .ph b{font:600 30px Lora}
+.paper .ph small{font:700 15px Montserrat;letter-spacing:3px;color:#8A97A8}
+.row{display:flex;align-items:center;gap:18px;padding:14px 0;border-bottom:1px dashed #E6DFD2}
+.row:last-of-type{border-bottom:none}
+.cb{flex:none;width:40px;height:40px;border-radius:10px;border:3px solid var(--mintD);display:flex;align-items:center;justify-content:center}
+.n{flex:none;width:58px;height:58px;border-radius:16px;display:flex;align-items:center;justify-content:center;font:800 24px Montserrat}
+.tx b{display:block;font:700 25px/1.2 Montserrat}
+.tx span{display:block;font:500 19px/1.35 Inter;color:#4A5B72;margin-top:3px}
+.tx span i{font-style:normal;color:var(--gold);font-weight:700}
+.tip{position:absolute;left:30px;right:30px;bottom:18px;display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:14px;background:#FBF3E2;font:600 18px Inter;color:#6B5320}
+.cta{position:absolute;left:64px;right:64px;top:1112px;height:82px;border-radius:41px;background:var(--navy);display:flex;align-items:center;justify-content:space-between;padding:0 11px 0 34px;box-shadow:0 14px 28px -12px rgba(14,42,77,.45)}
+.cta .l{font:700 23px Montserrat;color:#fff}
+.cta .l small{display:block;font:400 16px Inter;color:var(--gold2);margin-top:3px}
+.cta .btn{height:60px;padding:0 28px;border-radius:30px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);font:800 20px Montserrat;display:flex;align-items:center}
+.ftr{position:absolute;left:0;right:0;bottom:0;height:130px;background:var(--navy)}
+.ftr:before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold))}
+.svc{position:absolute;top:26px;left:0;right:0;display:flex;justify-content:center;gap:34px;font:600 19px Montserrat;color:#fff}
+.svc span,.contact span{display:flex;align-items:center;gap:9px}
+.contact{position:absolute;top:76px;left:0;right:0;display:flex;justify-content:center;gap:46px;font:500 22px Inter;color:var(--gold2)}
+
+h1{font-size:56px}
+.sub{position:absolute;left:64px;right:64px;top:322px;font:500 22px Inter;color:#4A5B72}
+.col{position:absolute;top:372px;width:430px}
+.cc{height:210px;border-radius:24px;padding:26px 28px;position:relative;overflow:hidden;box-shadow:0 26px 40px -24px rgba(14,42,77,.55)}
+.cc .chip{width:56px;height:42px;border-radius:9px;background:linear-gradient(135deg,#E9CD8E,#B8893A);margin-bottom:16px;position:relative}
+.cc .chip:after{content:"";position:absolute;left:10px;right:10px;top:13px;height:2px;background:rgba(14,42,77,.35);box-shadow:0 8px 0 rgba(14,42,77,.35)}
+.cc .num{font:600 24px Montserrat;letter-spacing:4px;opacity:.85}
+.cc .lab{position:absolute;left:28px;bottom:24px;font:800 22px Montserrat;letter-spacing:3px}
+.cc .circ{position:absolute;right:-40px;top:-40px;width:170px;height:170px;border-radius:50%;opacity:.18}
+.list{margin-top:14px;display:flex;flex-direction:column;gap:8px}
+.it{display:flex;align-items:center;gap:12px;height:40px;border-radius:12px;padding:0 16px;font:600 18px Inter;background:#fff;border:1.5px solid #ECE4D6;color:#0E2A4D}
+.it i{width:10px;height:10px;border-radius:50%;flex:none}
+.neq{position:absolute;left:504px;top:441px;width:72px;height:72px;border-radius:50%;background:#C49A4A;color:#0E2A4D;font:800 44px/72px Montserrat;text-align:center;box-shadow:0 10px 20px -8px rgba(0,0,0,.35);border:5px solid #FBF7F0}
+.why{position:absolute;left:64px;right:64px;top:808px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.w{height:84px;border-radius:16px;background:#fff;border:1.5px solid #ECE4D6;display:flex;align-items:center;gap:14px;padding:0 18px}
+.w .ic{flex:none;width:46px;height:46px;border-radius:13px;display:flex;align-items:center;justify-content:center}
+.w b{display:block;font:800 18.5px Montserrat}
+.w span{display:block;font:500 15.5px Inter;color:#4A5B72;margin-top:2px}
+.wh{position:absolute;left:64px;top:766px;font:800 23px Montserrat}
+.wh span{color:#C49A4A}
+.tip{position:absolute;left:64px;right:64px;top:1010px;height:60px;border-radius:16px;background:#FBF3E2;border:1.5px solid #F0DFB8;display:flex;align-items:center;gap:12px;padding:0 20px;font:600 18.5px Inter;color:#6B5320}
+.tip b{color:#0E2A4D}
+</style></head><body>
+<svg class="abs" style="left:0;top:0" width="1080" height="20"><rect width="1080" height="10" fill="#0E2A4D"/><rect y="10" width="1080" height="4" fill="#C49A4A"/></svg>
+<img class="logo" src="assets/logo.png">
+<div class="tag">MONEY RULE #1</div>
+<h1>Keep Business &amp; Personal<br><em>Expenses Separate</em></h1>
+<div class="sub">One account for the business. One for you. Never mix the two.</div>
+<div class="col" style="left:64px">
+ <div class="cc" style="background:linear-gradient(135deg,#1F4C80,#0E2A4D);color:#fff"><div class="circ" style="background:#E2C27F"></div><div class="chip"></div><div class="num">•••• •••• •••• 2026</div><div class="lab" style="color:#E2C27F">BUSINESS</div></div>
+ <div class="list"><div class="it"><i style="background:#0E2A4D"></i>Office supplies</div><div class="it"><i style="background:#0E2A4D"></i>Business software</div><div class="it"><i style="background:#0E2A4D"></i>Client travel</div></div>
+</div>
+<div class="neq">≠</div>
+<div class="col" style="right:64px">
+ <div class="cc" style="background:linear-gradient(135deg,#F3D9E1,#E6E0F5);color:#0E2A4D"><div class="circ" style="background:#C9667F"></div><div class="chip"></div><div class="num">•••• •••• •••• 1234</div><div class="lab" style="color:#A84F66">PERSONAL</div></div>
+ <div class="list"><div class="it"><i style="background:#C9667F"></i>Groceries</div><div class="it"><i style="background:#C9667F"></i>Family dinners</div><div class="it"><i style="background:#C9667F"></i>Personal shopping</div></div>
+</div>
+<div class="wh">Why it <span>matters:</span></div>
+<div class="why"><div class="w"><div class="ic" style="background:#D8F0E4"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3F9A73" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div><b>Cleaner books</b><span>Every transaction is clearly business.</span></div></div><div class="w"><div class="ic" style="background:#FBE9C9"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#B8893A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></div><div><b>Smoother tax time</b><span>No sorting through mixed statements.</span></div></div><div class="w"><div class="ic" style="background:#DDEBF7"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2D6CA8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div><div><b>True profit picture</b><span>Personal spending won't blur results.</span></div></div><div class="w"><div class="ic" style="background:#E6E0F5"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6B5BA8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></div><div><b>Stronger records</b><span>Clear support if questions come up.</span></div></div></div>
+<div class="tip"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C49A4A" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span><b>Simple start:</b> a dedicated business bank account and card.</span></div>
+<div class="cta">
+  <div class="l">Keep your business books clean<small>Bookkeeping &amp; categorization for U.S. small businesses</small></div>
+  <div class="btn">Let's Talk →</div>
+</div>
+
+<div class="ftr">
+  <div class="svc">
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h6"/></svg>Bookkeeping Services</span>
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>QuickBooks Support</span>
+    <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2.2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Financial Reporting</span>
+  </div>
+  <div class="contact">
+    <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>www.accountingharbor.com</span>
+    <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E2C27F" stroke-width="2"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 013 5a2 2 0 012-2z"/></svg>+1 646-814-3467</span>
+  </div>
+</div>
+</body></html>
