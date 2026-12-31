@@ -31,3 +31,4 @@
 | 25 | 3 Financial Questions Every Business Owner Should Ask (speech bubbles → P&L, Cash Flow, Balance Sheet) | posts/three-financial-questions.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-28 |
 | 26 | Are Your Outstanding Invoices Affecting Your Growth? (padlock + growth plans ON HOLD + 3 unlock steps) | posts/invoices-holding-growth.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-29 |
 | 27 | Keep Business & Personal Expenses Separate (two payment cards ≠ + why it matters + simple start) | posts/separate-business-personal.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-30 |
+| — | Happy New Year 2027 greeting (navy/gold fireworks) | posts/new-year-2027.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-31 |
