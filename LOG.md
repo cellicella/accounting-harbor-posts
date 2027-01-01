@@ -32,3 +32,4 @@
 | 26 | Are Your Outstanding Invoices Affecting Your Growth? (padlock + growth plans ON HOLD + 3 unlock steps) | posts/invoices-holding-growth.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-29 |
 | 27 | Keep Business & Personal Expenses Separate (two payment cards ≠ + why it matters + simple start) | posts/separate-business-personal.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-30 |
 | — | Happy New Year 2027 greeting (navy/gold fireworks) | posts/new-year-2027.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2026-12-31 |
+| 28 | Your Monthly Financial Review Checklist (Jan 2027 desk calendar, 7 steps) | posts/monthly-review-checklist.png | Instagram, Facebook Page, LinkedIn (Kokila) | 2027-01-01 |
